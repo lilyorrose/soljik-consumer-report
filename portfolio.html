@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>네이버 검색 1위 노출 레퍼런스 — 포항 맛집·카페 내돈내산 노트(솔직컨슈머)</title>
-<meta name="description" content="포항 지역 맛집·뷰티·숙소를 직접 다녀와 쓴 네이버 블로그 글이 모바일 네이버 검색에서 1위에 노출된 실제 캡처 모음. 2026-12-11 확인.">
+<meta name="description" content="포항 지역 맛집·뷰티·숙소를 직접 다녀와 쓴 네이버 블로그 글이 모바일 네이버 검색에서 1위에 노출된 실제 캡처 모음. 방문 후기도 검색에 노출되면 딱 1만 원만 받습니다. 2026-12-11 확인.">
 <meta name="color-scheme" content="light">
 <meta property="og:title" content="네이버 검색 1위 노출 레퍼런스 — 솔직컨슈머">
 <meta property="og:description" content="모바일 네이버에서 직접 검색해 캡처한 1위 노출 기록 (2026-12-11 기준)">
@@ -69,6 +69,30 @@
   .stat span{display:block;margin-top:3px;font-size:11.5px;color:var(--muted);font-weight:600}
   .stat.naver b{color:var(--naver-d)}
 
+  /* 1만 원 제안 */
+  .offer{position:relative;display:flex;align-items:center;gap:18px;margin:24px 0 0;padding:24px 22px 20px;border-radius:18px;
+    background:linear-gradient(145deg,#ffffff 0%,#f4f8ff 58%,#eefbf3 100%);
+    border:1px solid #dbe6fb;
+    box-shadow:0 1px 2px rgba(15,23,42,.04), 0 20px 38px -26px rgba(37,80,224,.55)}
+  .offer-tag{position:absolute;top:-11px;left:16px;display:inline-flex;align-items:center;gap:6px;
+    padding:4px 11px;border-radius:999px;border:1px solid #ecd79b;color:#7a5410;
+    background:linear-gradient(180deg,#fdf4dc,#f7e5b5);
+    font-size:11.5px;font-weight:800;letter-spacing:.02em;
+    box-shadow:0 8px 14px -10px rgba(177,127,40,.95)}
+  .offer-tag i{width:6px;height:6px;border-radius:50%;background:#c99a2e;display:block}
+  .offer-body{min-width:0;flex:1 1 auto}
+  .offer-eyebrow{margin:0;font-size:13.5px;font-weight:700;color:var(--muted);letter-spacing:0}
+  .offer-line{margin:4px 0 0;font-size:18px;font-weight:800;line-height:1.48;letter-spacing:-0.025em;word-break:keep-all}
+  .offer-line b{font-weight:inherit;color:var(--blue-d);background:linear-gradient(transparent 62%,#dbe6ff 62%)}
+  .offer-sub{margin:7px 0 0;font-size:12.5px;font-weight:600;color:var(--muted);word-break:keep-all}
+  .offer-sub b{color:var(--ink2);font-weight:700}
+  .offer-seal{flex:0 0 auto;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;align-content:center;
+    transform:rotate(-7deg);border:1px solid #ead59a;color:#7a5410;text-align:center;line-height:1.05;
+    background:radial-gradient(circle at 34% 26%,#fffdf6 0%,#fbeecb 58%,#f1dca0 100%);
+    box-shadow:inset 0 1px 0 #fff, 0 12px 22px -14px rgba(177,127,40,.9)}
+  .offer-seal b{display:block;font-size:24px;font-weight:800;letter-spacing:-0.04em}
+  .offer-seal span{display:block;margin-top:2px;font-size:11px;font-weight:800;letter-spacing:.14em;opacity:.85}
+
   /* 섹션 */
   section{padding:34px 0 0}
   .sec-head{margin:0 0 14px}
@@ -121,6 +145,10 @@
   .contact{background:linear-gradient(160deg,#12307f,#2550e0);color:#fff;border-radius:22px;padding:22px 20px;margin-top:16px;box-shadow:var(--shadow-lift)}
   .contact h2{color:#fff;font-size:20px}
   .contact p{margin:8px 0 0;font-size:14px;color:#dbe4ff}
+  .contact .offer-line{display:inline-block;margin:11px 0 0;padding:9px 14px;border-radius:12px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
+    font-size:14.5px;color:#fff;letter-spacing:-0.01em}
+  .contact .offer-line b{background:none;color:#ffe6a8}
   .contact .cap-links{margin-top:14px}
   .contact .btn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
   .contact .btn.pri{background:var(--naver);border-color:var(--naver)}
@@ -136,8 +164,13 @@
   @media (max-width:480px){
     .brand-kicker{display:none}
   }
+  @media (max-width:560px){
+    .offer-seal{display:none}
+  }
   @media (max-width:420px){
     h1{font-size:26px}
+    .offer{padding:21px 15px 17px}
+    .offer-line{font-size:16px}
     .stat b{font-size:19px}
     .how{grid-template-columns:1fr 1fr}
     .kw{font-size:17px}
@@ -165,6 +198,17 @@
   <div class="hero">
     <span class="kicker"><i></i>2026년 12월 11일 · 모바일 네이버에서 직접 확인</span>
     <h1>사장님, <em>네이버 검색 1위</em>에<br>노출되는 후기를 씁니다</h1>
+
+    <div class="offer">
+      <span class="offer-tag"><i></i>1만 원 제안</span>
+      <div class="offer-body">
+        <p class="offer-eyebrow">나 이렇게 노출시키고 있어요.</p>
+        <p class="offer-line">방문 후기도 검색에 노출되면, <b>딱 1만 원</b>만 주세요.</p>
+        <p class="offer-sub">글이 실제로 검색에 나온 걸 확인하신 뒤에 말씀 주시면 됩니다.</p>
+      </div>
+      <span class="offer-seal" aria-hidden="true"><b>1만</b><span>원</span></span>
+    </div>
+
     <p class="lead">
       안녕하세요, 포항 북구·영일대를 중심으로 맛집·뷰티·숙소를 직접 다녀와 쓰는 블로그
       「포항 맛집·카페 내돈내산 노트(솔직컨슈머)」입니다. 아래 화면은 모두 <b>제가 쓴 글이 실제로
@@ -238,6 +282,7 @@
   <section id="contact">
     <div class="contact">
       <h2>사장님 가게도 한 번 다녀와서 써 보겠습니다</h2>
+      <p class="offer-line">방문 후기도 검색에 노출되면, <b>딱 1만 원</b>만 주세요.</p>
       <p>가게 이름·주소·방문 가능한 기간만 알려 주시면 됩니다. 상위에 노출되는지는 검색어와 경쟁 글에 따라 달라지므로, 먼저 현재 노출 상태를 확인해 드리고 가능한 키워드를 같이 정합니다.</p>
       <div class="cap-links">
         <a class="btn pri" href="https://blog.naver.com/perfume7942" target="_blank" rel="noopener">블로그 보기 ↗</a>
