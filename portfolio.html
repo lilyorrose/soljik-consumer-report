@@ -1186,6 +1186,8 @@ const CATS = {
 
   function resetSim(){
     clearInterval(simTimer); simTimer = null;
+    const foot = $('.sim-foot');
+    if (foot) foot.hidden = false;
     simBar.style.width = '0%';
     simPct.textContent = '0%';
     simBarWrap.setAttribute('aria-valuenow', '0');
@@ -1211,6 +1213,8 @@ const CATS = {
     clearInterval(simTimer); simTimer = null;
     paint(100);
     steps.forEach(li => { li.classList.add('done'); li.classList.remove('on'); });
+    const foot = $('.sim-foot');
+    if (foot) foot.hidden = true;
     $('#simResult').hidden = false;
     simulated = true;
     $('#runBtn').textContent = '다시 테스트하기';
