@@ -113,20 +113,15 @@
   .shot{position:relative;border-radius:18px;overflow:hidden;background:#fff;border:1px solid #fff;
     box-shadow:0 2px 4px rgba(12,26,51,.06), 0 30px 50px -26px rgba(12,26,51,.55)}
   .shot img{width:100%;height:auto}
-  .shot.s1{transform:rotate(-1.4deg);z-index:2}
-  .float-badge{position:absolute;left:2px;top:-2px;z-index:4;display:inline-flex;align-items:center;gap:6px;
-    background:linear-gradient(180deg,#0ad168,#02a94b);color:#fff;font-size:13px;font-weight:800;padding:8px 13px;border-radius:999px;
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.4), 0 14px 26px -12px rgba(3,199,90,.95);transform:rotate(-3deg);
-    animation:floaty 5s ease-in-out infinite}
-  .proof{position:relative;z-index:3;display:flex;align-items:center;gap:10px;width:fit-content;max-width:94%;
-    margin:-18px 0 0 16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px 10px 11px;
-    box-shadow:inset 0 1px 0 #fff, 0 18px 30px -20px rgba(12,26,51,.65);transform:rotate(-1deg)}
+  .shot.s1{transform:rotate(-1.2deg);z-index:2}
+  .proof{position:relative;z-index:3;display:flex;align-items:center;gap:10px;width:fit-content;max-width:96%;
+    margin:12px 0 0 4px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px 10px 11px;
+    box-shadow:inset 0 1px 0 #fff, 0 18px 30px -20px rgba(12,26,51,.65)}
   .proof .p-ic{flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
     background:var(--naver-soft);border:1px solid #c7efd7;color:#0a8a45;font-size:13px;font-weight:800}
   .proof b{display:block;font-size:13.5px;font-weight:800;line-height:1.3;letter-spacing:-.02em}
   .proof small{display:block;margin-top:2px;font-size:11px;color:var(--muted);font-weight:700}
   @keyframes floaty{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-7px)}}
-
   /* ── 1만 원 제안 ─────────────────────── */
   .offer{position:relative;display:flex;align-items:center;gap:18px;margin:26px 0 0;padding:26px 22px 22px;border-radius:20px;
     background:linear-gradient(145deg,#ffffff 0%,#f4f8ff 56%,#edfbf3 100%);
@@ -547,15 +542,14 @@
       </div>
 
       <div class="stage" aria-hidden="true">
-        <span class="float-badge">✓ 블로그 탭 1위</span>
         <div class="shot s1">
-          <img src="assets/naver-rank/07-laserarena-pohangjeom-card.jpg?v=20261213" alt="" loading="eager">
+          <img src="assets/naver-rank/07-laserarena-pohangjeom-card.jpg?v=20261213" alt="">
         </div>
         <div class="proof">
           <span class="p-ic" aria-hidden="true">✓</span>
           <span>
             <b>레이저아레나 포항점 · 블로그 탭 1위</b>
-            <small>2026.12.13 직접 검색해 캡처</small>
+            <small>2026.12.13 모바일 네이버에서 직접 검색</small>
           </span>
         </div>
       </div>
@@ -867,7 +861,7 @@
 
 <!-- 토스트 -->
 <div class="toast" id="toast" role="status" aria-live="polite">
-  <span class="t-ic" aria-hidden="true">✓</span><span id="toastText">완료</span>
+  <span class="t-ic" aria-hidden="true">✓</span><span id="toastText"></span>
 </div>
 
 <!-- 라이트박스 -->
