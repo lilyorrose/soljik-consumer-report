@@ -221,8 +221,8 @@
   .notif-dot{width:7px;height:7px;border-radius:50%;background:#ff4d4f;display:block;box-shadow:0 0 0 4px rgba(255,77,79,.14);
     animation:pulse 2s infinite}
   @keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(255,77,79,.14)}50%{box-shadow:0 0 0 7px rgba(255,77,79,.05)}}
-  .notif-main{margin:4px 0 0;font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
-  .notif-sub{margin:2px 0 0;font-size:12.5px;color:var(--muted);font-weight:600}
+  .notif-main{display:block;margin:4px 0 0;font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
+  .notif-sub{display:block;margin:2px 0 0;font-size:12.5px;color:var(--muted);font-weight:600}
   .notif-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:#08743a;background:var(--naver-soft);
     border:1px solid #c7efd7;border-radius:999px;padding:8px 12px;white-space:nowrap;transition:background .2s}
   .notif[aria-expanded="true"] .notif-go{background:#e2f8ec}
@@ -474,6 +474,12 @@
     .stage{display:block;max-width:430px;margin:2px auto 0;padding:14px 4px 6px}
     .proof{margin-left:10px}
   }
+  @media (max-width:640px){
+    .m-head{display:grid;grid-template-columns:1fr auto;grid-template-areas:"no state" "title title";gap:9px 10px}
+    .m-no{grid-area:no}
+    .m-state{grid-area:state;margin-left:0;justify-self:end}
+    .m-title{grid-area:title}
+  }
   @media (max-width:560px){
     .offer-seal{display:none}
     .brand-kicker{display:none}
@@ -483,8 +489,16 @@
     .cat{min-height:92px;padding:12px}
     .cat b{font-size:14.5px}
     .contract{grid-template-columns:1fr}
-    .face{min-height:270px}
+    .face{min-height:235px;padding:18px 16px}
     .finish .checks span{font-size:11.5px}
+    .notif{flex-wrap:wrap;padding:14px}
+    .notif-tx{flex:1 1 calc(100% - 62px)}
+    .notif-go{order:3;width:100%;justify-content:center;margin-top:2px;min-height:44px}
+  }
+  @media (max-width:430px){
+    .brand-name{display:none}
+    .brand{gap:0}
+    .topbar-in{gap:8px}
   }
   @media (max-width:400px){
     .stat b{font-size:20px}
@@ -522,7 +536,7 @@
   <div class="hero">
     <div class="hero-grid">
       <div>
-        <span class="kicker"><i></i>2026년 12월 13일 · 모바일 네이버에서 직접 확인</span>
+        <span class="kicker"><i></i>2026.12.13 · 모바일 네이버 직접 확인</span>
         <h1>사장님, <em>네이버 검색 1위</em>에<br>노출되는 후기를 씁니다</h1>
         <p class="lead">
           포항 북구·영일대를 중심으로 맛집·뷰티·놀거리를 직접 다녀와 쓰는
@@ -535,9 +549,9 @@
           <a class="btn ghost" href="#gallery">실제 캡처 먼저 보기</a>
         </div>
         <div class="stats">
-          <div class="stat naver"><b>5</b><span>블로그 탭 1위 키워드</span></div>
+          <div class="stat naver"><b>5</b><span>1위 키워드</span></div>
           <div class="stat"><b>6</b><span>2~3위 키워드</span></div>
-          <div class="stat"><b>12.13</b><span>직접 확인한 날</span></div>
+          <div class="stat"><b>12.13</b><span>확인한 날</span></div>
         </div>
       </div>
 
