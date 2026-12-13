@@ -2,33 +2,35 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>네이버 검색 1위 노출 레퍼런스 — 포항 맛집·카페 내돈내산 노트(솔직컨슈머)</title>
-<meta name="description" content="포항 지역 맛집·뷰티·숙소를 직접 다녀와 쓴 네이버 블로그 글이 모바일 네이버 검색에서 1위에 노출된 실제 캡처 모음. 방문 후기도 검색에 노출되면 딱 1만 원만 받습니다. 2026-12-11 확인.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>네이버 블로그 탭 1위, 직접 눌러 보세요 — 포항 내돈내산 노트(솔직컨슈머)</title>
+<meta name="description" content="포항 맛집·뷰티·놀거리를 직접 다녀와 쓴 글이 모바일 네이버 블로그 탭에서 1위로 확인된 실제 캡처. 카드를 뒤집고, 업종을 누르고, 노출 테스트까지 30초 체험. 방문 후기가 검색에 노출되면 딱 1만 원만 받습니다. 2026-12-13 확인.">
 <meta name="color-scheme" content="light">
-<meta property="og:title" content="네이버 검색 1위 노출 레퍼런스 — 솔직컨슈머">
-<meta property="og:description" content="모바일 네이버에서 직접 검색해 캡처한 1위 노출 기록 (2026-12-11 기준)">
+<meta name="theme-color" content="#f4f7fc">
+<meta property="og:title" content="네이버 블로그 탭 1위 — 직접 눌러 보는 제안서 · 솔직컨슈머">
+<meta property="og:description" content="포항 매장 1위 기록 5건. 카드 뒤집기 → 업종 선택 → 노출 테스트까지 30초 체험 (2026-12-13 확인)">
 <meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2303c75a'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='34' font-weight='700' fill='white' text-anchor='middle'%3E%E2%9C%93%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --bg:#f2f5fa;
+    --bg:#f4f7fc;
     --card:#ffffff;
-    --ink:#0f172a;
-    --ink2:#334155;
-    --muted:#64748b;
-    --line:#e4e9f2;
-    --line2:#eef1f7;
-    --blue:#2550e0;
+    --ink:#0c1a33;
+    --ink2:#31415c;
+    --muted:#6a7a93;
+    --line:#e5eaf4;
+    --line2:#eef2f9;
+    --blue:#2558e8;
     --blue-d:#1a3ec0;
     --blue-soft:#eef3ff;
     --naver:#03c75a;
     --naver-d:#02a94b;
-    --naver-soft:#eafaf0;
+    --naver-soft:#e9faf0;
     --gold:#b17f28;
     --gold-soft:#fdf6e7;
-    --radius:18px;
-    --shadow:0 1px 2px rgba(15,23,42,.04), 0 10px 28px -18px rgba(15,23,42,.28);
-    --shadow-lift:0 2px 4px rgba(15,23,42,.05), 0 18px 38px -22px rgba(15,23,42,.34);
+    --r:22px;
+    --sh:0 1px 2px rgba(12,26,51,.05), 0 10px 30px -20px rgba(12,26,51,.30);
+    --sh-lift:0 2px 6px rgba(12,26,51,.06), 0 24px 48px -26px rgba(12,26,51,.38);
     --font:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", "Noto Sans KR", "Helvetica Neue", Arial, sans-serif;
   }
   *,*::before,*::after{box-sizing:border-box}
@@ -36,231 +38,792 @@
   body{
     margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
     background-image:
-      radial-gradient(900px 420px at 8% -10%, rgba(37,80,224,.10), transparent 62%),
-      radial-gradient(760px 360px at 96% 2%, rgba(3,199,90,.10), transparent 60%);
-    background-repeat:no-repeat;line-height:1.62;letter-spacing:-0.01em;
-    -webkit-font-smoothing:antialiased;
+      radial-gradient(1000px 460px at 6% -8%, rgba(37,88,232,.11), transparent 62%),
+      radial-gradient(820px 420px at 98% 0%, rgba(3,199,90,.11), transparent 58%),
+      linear-gradient(180deg,#f7f9fd 0%,#f2f6fc 42%,#f6f9fd 100%);
+    background-attachment:fixed;
+    line-height:1.65;letter-spacing:-0.012em;
+    -webkit-font-smoothing:antialiased;word-break:keep-all;
+    overflow-x:hidden;
   }
   img{max-width:100%;display:block}
   a{color:inherit}
+  button{font-family:inherit;color:inherit}
   .skip{position:absolute;left:-9999px}
-  .skip:focus{left:0;top:0;background:#fff;color:var(--blue);padding:10px 16px;border-radius:0 0 10px 0;font-weight:700;z-index:99}
-  .wrap{max-width:960px;margin:0 auto;padding:0 18px}
+  .skip:focus{left:0;top:0;background:#fff;color:var(--blue);padding:10px 16px;border-radius:0 0 12px 0;font-weight:800;z-index:99}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+  :focus-visible{outline:3px solid rgba(37,88,232,.55);outline-offset:3px;border-radius:12px}
 
-  /* 상단 바 */
-  .topbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
-  .topbar-in{max-width:960px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:10px}
+  /* ── 상단 바 ───────────────────────────── */
+  .topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);
+    -webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);
+    border-bottom:1px solid rgba(229,234,244,.9)}
+  .topbar-in{max-width:1060px;margin:0 auto;padding:9px 18px;display:flex;align-items:center;gap:12px}
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
-  .mark{width:36px;height:36px;flex:0 0 36px;border-radius:11px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px;background:linear-gradient(150deg,#3b6bf0,#1c3fc4);box-shadow:0 6px 14px -6px rgba(37,80,224,.65)}
-  .brand-kicker{margin:0;font-size:10.5px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;line-height:1.4}
-  .brand-name{margin:0;font-size:14.5px;font-weight:800;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .top-cta{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;text-decoration:none;padding:7px 12px;border-radius:999px;background:var(--naver-soft);color:#0a7a3b;border:1px solid #c9f0d8;white-space:nowrap}
+  .mark{width:38px;height:38px;flex:0 0 38px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;
+    background:linear-gradient(150deg,#3f72ff,#1a3ec0);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.45), 0 8px 16px -8px rgba(37,88,232,.75)}
+  .brand-kicker{margin:0;font-size:10.5px;font-weight:800;letter-spacing:.09em;color:var(--muted);text-transform:uppercase;line-height:1.4;display:block}
+  .brand-name{margin:0;font-size:15px;font-weight:800;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+  .top-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+  .progress-pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 7px 10px;border-radius:999px;background:#fff;border:1px solid var(--line);
+    box-shadow:0 4px 14px -10px rgba(12,26,51,.5);font-size:12.5px;font-weight:800;color:var(--ink2);white-space:nowrap}
+  .dots{display:inline-flex;gap:4px}
+  .dots i{width:7px;height:7px;border-radius:50%;background:#d7deea;display:block;transition:background .3s, transform .3s}
+  .dots i.on{background:var(--naver);transform:scale(1.15);box-shadow:0 0 0 3px rgba(3,199,90,.14)}
+  .top-cta{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;text-decoration:none;padding:8px 14px;border-radius:999px;
+    background:var(--naver-soft);color:#08743a;border:1px solid #c7efd7;white-space:nowrap;transition:transform .15s, background .2s}
+  .top-cta:hover{background:#e0f7e9}
 
-  /* 히어로 */
-  .hero{padding:34px 0 8px}
-  .kicker{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:800;color:var(--naver-d);background:var(--naver-soft);border:1px solid #c9f0d8;border-radius:999px;padding:6px 12px;letter-spacing:.01em}
-  .kicker i{width:6px;height:6px;border-radius:50%;background:var(--naver);display:block}
-  h1{margin:14px 0 0;font-size:30px;line-height:1.32;letter-spacing:-0.03em;font-weight:800}
-  h1 em{font-style:normal;color:var(--blue)}
-  .lead{margin:12px 0 0;font-size:15px;color:var(--ink2)}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px 0 0}
-  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 12px 11px;box-shadow:var(--shadow)}
-  .stat b{display:block;font-size:21px;line-height:1.15;font-weight:800;letter-spacing:-0.02em}
-  .stat span{display:block;margin-top:3px;font-size:11.5px;color:var(--muted);font-weight:600}
+  /* ── 히어로 ───────────────────────────── */
+  .hero{padding:30px 0 6px}
+  .hero-grid{display:grid;gap:26px;align-items:center}
+  .kicker{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;color:#08743a;background:var(--naver-soft);
+    border:1px solid #c7efd7;border-radius:999px;padding:7px 13px;letter-spacing:.005em}
+  .kicker i{width:7px;height:7px;border-radius:50%;background:var(--naver);display:block;box-shadow:0 0 0 4px rgba(3,199,90,.16)}
+  h1{margin:15px 0 0;font-size:clamp(28px,5.1vw,43px);line-height:1.28;letter-spacing:-0.035em;font-weight:800}
+  h1 em{font-style:normal;color:var(--blue);white-space:nowrap;
+    background:linear-gradient(transparent 66%,rgba(37,88,232,.14) 66%);border-radius:3px}
+  .lead{margin:14px 0 0;font-size:16.5px;color:var(--ink2);line-height:1.7}
+  .lead b{color:var(--ink);font-weight:800}
+  .hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-size:15.5px;font-weight:800;letter-spacing:-.01em;
+    padding:0 20px;min-height:54px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer;
+    transition:transform .14s ease, box-shadow .2s ease, background .2s ease;box-shadow:0 1px 2px rgba(12,26,51,.04),0 6px 16px -12px rgba(12,26,51,.5)}
+  .btn:hover{transform:translateY(-1px)}
+  .btn:active{transform:translateY(1px)}
+  .btn.pri{background:linear-gradient(180deg,#2f66ff,#1c40c9);color:#fff;border-color:#1b3cc0;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.35), 0 12px 24px -12px rgba(37,88,232,.85)}
+  .btn.naver{background:linear-gradient(180deg,#09d264,#02a94b);color:#fff;border-color:#02a04a;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.4), 0 12px 24px -12px rgba(3,199,90,.8)}
+  .btn.ghost{background:rgba(255,255,255,.7)}
+  .btn.sm{min-height:44px;font-size:14px;padding:0 15px;border-radius:12px}
+  .btn[disabled]{opacity:.55;cursor:not-allowed;transform:none}
+
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:22px 0 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 13px 12px;box-shadow:var(--sh)}
+  .stat b{display:block;font-size:23px;line-height:1.12;font-weight:800;letter-spacing:-0.03em}
+  .stat span{display:block;margin-top:4px;font-size:12.5px;color:var(--muted);font-weight:700}
   .stat.naver b{color:var(--naver-d)}
 
-  /* 1만 원 제안 */
-  .offer{position:relative;display:flex;align-items:center;gap:18px;margin:24px 0 0;padding:24px 22px 20px;border-radius:18px;
-    background:linear-gradient(145deg,#ffffff 0%,#f4f8ff 58%,#eefbf3 100%);
-    border:1px solid #dbe6fb;
-    box-shadow:0 1px 2px rgba(15,23,42,.04), 0 20px 38px -26px rgba(37,80,224,.55)}
-  .offer-tag{position:absolute;top:-11px;left:16px;display:inline-flex;align-items:center;gap:6px;
-    padding:4px 11px;border-radius:999px;border:1px solid #ecd79b;color:#7a5410;
-    background:linear-gradient(180deg,#fdf4dc,#f7e5b5);
-    font-size:11.5px;font-weight:800;letter-spacing:.02em;
-    box-shadow:0 8px 14px -10px rgba(177,127,40,.95)}
+  /* 히어로 비주얼 */
+  .stage{position:relative;padding:16px 8px;display:none}
+  .stage::before{content:"";position:absolute;inset:8% 4% 4%;border-radius:36px;
+    background:radial-gradient(60% 60% at 50% 45%, rgba(37,88,232,.16), rgba(3,199,90,.08) 62%, transparent 72%);filter:blur(6px)}
+  .shot{position:relative;border-radius:18px;overflow:hidden;background:#fff;border:1px solid #fff;
+    box-shadow:0 2px 4px rgba(12,26,51,.06), 0 30px 50px -26px rgba(12,26,51,.55)}
+  .shot img{width:100%;height:auto}
+  .shot.s1{transform:rotate(-3deg);z-index:2}
+  .shot.s2{position:absolute;right:2%;bottom:-6%;width:62%;transform:rotate(3.5deg);z-index:3}
+  .float-badge{position:absolute;left:-6px;top:2px;z-index:4;display:inline-flex;align-items:center;gap:6px;
+    background:linear-gradient(180deg,#0ad168,#02a94b);color:#fff;font-size:13px;font-weight:800;padding:8px 13px;border-radius:999px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.4), 0 14px 26px -12px rgba(3,199,90,.95);transform:rotate(-3deg);
+    animation:floaty 5s ease-in-out infinite}
+  .stage-cap{position:absolute;left:8px;bottom:-14px;z-index:5;font-size:11.5px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.9);
+    border:1px solid var(--line);padding:5px 10px;border-radius:999px}
+  @keyframes floaty{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-7px)}}
+
+  /* ── 1만 원 제안 ─────────────────────── */
+  .offer{position:relative;display:flex;align-items:center;gap:18px;margin:26px 0 0;padding:26px 22px 22px;border-radius:20px;
+    background:linear-gradient(145deg,#ffffff 0%,#f4f8ff 56%,#edfbf3 100%);
+    border:1px solid #d9e5fb;
+    box-shadow:inset 0 1px 0 #fff, 0 2px 4px rgba(12,26,51,.04), 0 26px 46px -30px rgba(37,88,232,.62)}
+  .offer-tag{position:absolute;top:-12px;left:18px;display:inline-flex;align-items:center;gap:6px;
+    padding:5px 12px;border-radius:999px;border:1px solid #ecd79b;color:#7a5410;
+    background:linear-gradient(180deg,#fdf4dc,#f6e3b1);
+    font-size:12px;font-weight:800;letter-spacing:.02em;
+    box-shadow:inset 0 1px 0 #fff, 0 10px 16px -12px rgba(177,127,40,.95)}
   .offer-tag i{width:6px;height:6px;border-radius:50%;background:#c99a2e;display:block}
   .offer-body{min-width:0;flex:1 1 auto}
-  .offer-eyebrow{margin:0;font-size:13.5px;font-weight:700;color:var(--muted);letter-spacing:0}
-  .offer-line{margin:4px 0 0;font-size:18px;font-weight:800;line-height:1.48;letter-spacing:-0.025em;word-break:keep-all}
+  .offer-eyebrow{margin:0;font-size:14px;font-weight:700;color:var(--muted)}
+  .offer-line{margin:5px 0 0;font-size:clamp(17px,2.6vw,19px);font-weight:800;line-height:1.5;letter-spacing:-0.028em}
   .offer-line b{font-weight:inherit;color:var(--blue-d);background:linear-gradient(transparent 62%,#dbe6ff 62%)}
-  .offer-sub{margin:7px 0 0;font-size:12.5px;font-weight:600;color:var(--muted);word-break:keep-all}
-  .offer-sub b{color:var(--ink2);font-weight:700}
-  .offer-seal{flex:0 0 auto;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;align-content:center;
+  .offer-sub{margin:8px 0 0;font-size:13.5px;font-weight:700;color:var(--muted)}
+  .offer-sub b{color:var(--ink2)}
+  .offer-seal{flex:0 0 auto;width:88px;height:88px;border-radius:50%;display:grid;place-items:center;align-content:center;
     transform:rotate(-7deg);border:1px solid #ead59a;color:#7a5410;text-align:center;line-height:1.05;
     background:radial-gradient(circle at 34% 26%,#fffdf6 0%,#fbeecb 58%,#f1dca0 100%);
-    box-shadow:inset 0 1px 0 #fff, 0 12px 22px -14px rgba(177,127,40,.9)}
-  .offer-seal b{display:block;font-size:24px;font-weight:800;letter-spacing:-0.04em}
-  .offer-seal span{display:block;margin-top:2px;font-size:11px;font-weight:800;letter-spacing:.14em;opacity:.85}
+    box-shadow:inset 0 1px 0 #fff, 0 14px 24px -16px rgba(177,127,40,.95)}
+  .offer-seal b{display:block;font-size:25px;font-weight:800;letter-spacing:-0.04em}
+  .offer-seal span{display:block;margin-top:3px;font-size:11px;font-weight:800;letter-spacing:.15em;opacity:.85}
 
-  /* 섹션 */
-  section{padding:34px 0 0}
-  .sec-head{margin:0 0 14px}
-  .sec-num{display:flex;align-items:center;gap:9px;margin:0 0 5px}
-  .sec-num i{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--blue);text-transform:uppercase}
-  .sec-num u{flex:1;height:1px;background:var(--line);text-decoration:none}
-  h2{margin:0;font-size:21px;letter-spacing:-0.02em;font-weight:800}
-  .sec-head p{margin:6px 0 0;font-size:13.5px;color:var(--muted)}
+  /* ── 섹션 공통 ───────────────────────── */
+  section{padding:44px 0 0;scroll-margin-top:80px}
+  .sec-head{margin:0 0 16px}
+  .sec-num{display:flex;align-items:center;gap:10px;margin:0 0 7px}
+  .sec-num i{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}
+  .sec-num u{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent);text-decoration:none}
+  h2{margin:0;font-size:clamp(22px,3.4vw,28px);letter-spacing:-0.03em;font-weight:800;line-height:1.34}
+  .sec-head p{margin:8px 0 0;font-size:15px;color:var(--muted);line-height:1.65}
+  .sec-head p b{color:var(--ink2)}
 
-  /* 캡처 카드 */
-  .cards{display:grid;gap:14px}
-  .cap{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
-  .cap-top{display:flex;align-items:center;gap:9px;padding:13px 15px 11px;flex-wrap:wrap}
-  .rank{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:#fff;background:var(--naver);border-radius:999px;padding:4px 11px;letter-spacing:0}
-  .rank.r2{background:#2550e0}
-  .rank.r3{background:#5b6b8c}
-  .tab{font-size:11.5px;font-weight:700;color:var(--muted);background:#f5f7fc;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
-  .kw{margin:0;padding:0 15px;font-size:19px;font-weight:800;letter-spacing:-0.02em;line-height:1.35}
-  .kw small{display:block;margin-top:3px;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:0}
-  .shot{display:block;margin:12px 0 0;background:#f0f0f0;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
-  .shot img{width:100%;height:auto;max-width:680px;margin:0 auto}
-  .shot-note{display:flex;align-items:center;gap:6px;justify-content:flex-end;padding:7px 15px 0;font-size:11.5px;color:var(--muted)}
-  .cap-body{padding:10px 15px 15px}
-  .cap-body p{margin:0;font-size:13.5px;color:var(--ink2)}
-  .cap-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
-  .btn{display:inline-flex;align-items:center;gap:5px;text-decoration:none;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:#f8fafd;color:var(--ink2)}
-  .btn.pri{background:var(--naver);border-color:var(--naver);color:#fff}
-  .meta{margin:9px 0 0;font-size:11.5px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+  /* ── 미션 카드 ───────────────────────── */
+  .mission{background:linear-gradient(180deg,#fff,#fdfeff);border:1px solid var(--line);border-radius:26px;
+    box-shadow:var(--sh);padding:20px 16px 18px;position:relative;overflow:hidden}
+  .mission + .mission{margin-top:18px}
+  .mission::after{content:"";position:absolute;inset:0 0 auto;height:3px;
+    background:linear-gradient(90deg,#2f66ff,#03c75a);opacity:.85}
+  .m-head{display:flex;align-items:flex-start;gap:12px;margin:0 0 14px;flex-wrap:wrap}
+  .m-no{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 12px;border-radius:999px;
+    background:var(--blue-soft);color:var(--blue-d);font-size:12.5px;font-weight:800;border:1px solid #dbe6ff}
+  .m-title{margin:0;font-size:clamp(19px,3vw,23px);font-weight:800;letter-spacing:-0.025em;line-height:1.35;flex:1 1 220px}
+  .m-state{flex:0 0 auto;margin-left:auto;font-size:12px;font-weight:800;color:var(--muted);background:#f4f7fc;border:1px solid var(--line);
+    border-radius:999px;padding:5px 11px;display:inline-flex;align-items:center;gap:6px;transition:all .3s}
+  .m-state::before{content:"";width:6px;height:6px;border-radius:50%;background:#c3ccda;display:block}
+  .m-state.done{color:#08743a;background:var(--naver-soft);border-color:#c7efd7}
+  .m-state.done::before{background:var(--naver);box-shadow:0 0 0 3px rgba(3,199,90,.16)}
+  .m-sub{margin:-4px 0 16px;font-size:14.5px;color:var(--muted)}
+  .m-sub b{color:var(--ink2)}
 
-  /* 표 */
-  .tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);font-size:13px}
-  .tbl th,.tbl td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line2)}
+  /* 카드 뒤집기 */
+  .flips{display:grid;gap:14px}
+  .flip{position:relative;perspective:1400px;border:0;background:none;padding:0;cursor:pointer;text-align:left;width:100%;
+    -webkit-tap-highlight-color:transparent;border-radius:20px}
+  .faces{display:grid;transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
+  .face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;padding:22px 19px;
+    display:flex;flex-direction:column;justify-content:center;min-height:250px;
+    transition:transform .8s cubic-bezier(.2,.75,.2,1);will-change:transform}
+  .face.front{background:linear-gradient(160deg,#ffffff,#f7faff);border:1px solid #e2e9f6;
+    box-shadow:inset 0 1px 0 #fff, 0 16px 30px -24px rgba(12,26,51,.65)}
+  .face.back{transform:rotateY(180deg);border:1px solid #e2e9f6;background:linear-gradient(160deg,#ffffff,#f6fbff);
+    box-shadow:inset 0 1px 0 #fff, 0 16px 30px -24px rgba(12,26,51,.6)}
+  .flip.is-flipped .front{transform:rotateY(-180deg)}
+  .flip.is-flipped .back{transform:rotateY(0)}
+  .flip.alt .face.back{background:linear-gradient(160deg,#ffffff,#f2fcf7);border-color:#cdeeda}
+  .f-tag{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.02em;
+    padding:5px 10px;border-radius:999px;background:#f1f4fa;color:var(--ink2);border:1px solid var(--line)}
+  .flip.alt .f-tag{background:var(--naver-soft);color:#08743a;border-color:#c7efd7}
+  .f-title{margin:11px 0 0;font-size:20px;font-weight:800;letter-spacing:-0.025em;line-height:1.35}
+  .f-desc{margin:8px 0 0;font-size:14.5px;color:var(--muted);line-height:1.6}
+  .f-hint{margin:16px 0 0;display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;color:var(--blue)}
+  .f-hint .tap{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--blue-soft);border:1px solid #dbe6ff;font-size:13px;
+    animation:tap 1.8s ease-in-out infinite}
+  @keyframes tap{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+  .b-title{display:block;margin:0 0 10px;font-size:15.5px;font-weight:800}
+  .b-list{display:grid;gap:9px;margin:0;padding:0}
+  .b-row{display:grid;grid-template-columns:22px 1fr;gap:9px;font-size:14px;line-height:1.55;color:var(--ink2);text-align:left}
+  .b-row .ic{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;
+    background:#fff;border:1px solid var(--line);color:var(--muted);margin-top:1px}
+  .back.ok .b-row .ic{background:var(--naver-soft);border-color:#c7efd7;color:#0a8a45}
+  .back.no .b-row .ic{background:#fff2f2;border-color:#f7d7d7;color:#c0392b}
+  .b-row b{color:var(--ink);font-weight:800}
+  .back .f-note{display:block;margin:12px 0 0;font-size:12.5px;color:var(--muted)}
+
+  /* 새 알림 */
+  .notif{width:100%;display:flex;align-items:center;gap:13px;padding:15px 15px;border-radius:18px;border:1px solid #dbe6ff;
+    background:linear-gradient(160deg,#ffffff,#f3f8ff);cursor:pointer;text-align:left;position:relative;overflow:hidden;
+    box-shadow:inset 0 1px 0 #fff, 0 16px 30px -24px rgba(37,88,232,.75);transition:transform .16s, box-shadow .25s}
+  .notif:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 #fff, 0 22px 34px -24px rgba(37,88,232,.8)}
+  .notif:active{transform:translateY(1px)}
+  .notif-ic{flex:0 0 46px;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:21px;
+    background:linear-gradient(160deg,#e8f0ff,#d9e6ff);border:1px solid #cfdcf9}
+  .notif-tx{min-width:0;flex:1}
+  .notif-top{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;color:var(--blue-d)}
+  .notif-dot{width:7px;height:7px;border-radius:50%;background:#ff4d4f;display:block;box-shadow:0 0 0 4px rgba(255,77,79,.14);
+    animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(255,77,79,.14)}50%{box-shadow:0 0 0 7px rgba(255,77,79,.05)}}
+  .notif-main{margin:4px 0 0;font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.4}
+  .notif-sub{margin:2px 0 0;font-size:12.5px;color:var(--muted);font-weight:600}
+  .notif-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:#08743a;background:var(--naver-soft);
+    border:1px solid #c7efd7;border-radius:999px;padding:8px 12px;white-space:nowrap;transition:background .2s}
+  .notif[aria-expanded="true"] .notif-go{background:#e2f8ec}
+  .notif[aria-expanded="true"] .notif-dot{animation:none;background:var(--naver);box-shadow:0 0 0 4px rgba(3,199,90,.14)}
+
+  .cat-panel{margin-top:14px;opacity:0;transform:translateY(-8px);transition:opacity .35s ease, transform .35s ease}
+  .cat-panel.open{opacity:1;transform:none}
+  .cat-lead{margin:0 0 10px;font-size:13.5px;font-weight:800;color:var(--ink2)}
+  .cats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .cat{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:14px 14px;border-radius:16px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;text-align:left;min-height:86px;transition:transform .15s, box-shadow .2s, border-color .2s, background .2s;
+    box-shadow:0 1px 2px rgba(12,26,51,.04), 0 10px 20px -18px rgba(12,26,51,.5)}
+  .cat:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(12,26,51,.05), 0 18px 28px -20px rgba(12,26,51,.6)}
+  .cat[aria-pressed="true"]{border-color:#9fd9b6;background:linear-gradient(160deg,#ffffff,#f0fbf5);
+    box-shadow:inset 0 1px 0 #fff, 0 0 0 3px rgba(3,199,90,.13)}
+  .cat-ic{font-size:20px;line-height:1}
+  .cat b{font-size:15px;font-weight:800;letter-spacing:-.02em}
+  .cat small{font-size:11.5px;font-weight:800;color:var(--muted);background:#f4f7fc;border:1px solid var(--line);border-radius:999px;padding:2px 8px;margin-top:2px}
+  .cat[aria-pressed="true"] small{color:#08743a;background:var(--naver-soft);border-color:#c7efd7}
+
+  .case-out{margin-top:14px}
+  .case-card{border-radius:20px;border:1px solid var(--line);background:#fff;overflow:hidden;box-shadow:var(--sh-lift);
+    animation:pop .45s cubic-bezier(.2,.9,.25,1.05)}
+  @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+  .case-top{display:flex;align-items:center;gap:8px;padding:13px 15px 0;flex-wrap:wrap}
+  .rank{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;color:#fff;background:linear-gradient(180deg,#0ad168,#02a94b);
+    border-radius:999px;padding:4px 11px;box-shadow:0 6px 12px -8px rgba(3,199,90,.9)}
+  .rank.r2{background:linear-gradient(180deg,#3a6cf7,#1f45cd);box-shadow:0 6px 12px -8px rgba(37,88,232,.9)}
+  .rank.r3{background:linear-gradient(180deg,#6f7d97,#56637c);box-shadow:none}
+  .rank.r0{background:linear-gradient(180deg,#9aa6ba,#7d889c);box-shadow:none}
+  .tab{font-size:11.5px;font-weight:800;color:var(--muted);background:#f5f7fc;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+  .case-kw{margin:9px 15px 0;font-size:19px;font-weight:800;letter-spacing:-.025em;line-height:1.35}
+  .case-kw small{display:block;margin-top:3px;font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:0}
+  .case-img{display:block;width:100%;border:0;padding:0;background:#eef2f8;cursor:zoom-in;margin-top:12px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+  .case-img img{width:100%;height:auto;display:block}
+  .case-body{padding:12px 15px 15px}
+  .case-body p{margin:0;font-size:14px;color:var(--ink2);line-height:1.6}
+  .case-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
+  .meta{margin:9px 0 0;font-size:12px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+  .case-empty{border-radius:20px;border:1px dashed #cfd9ea;background:linear-gradient(160deg,#fbfdff,#f4f8ff);padding:20px 18px;
+    box-shadow:inset 0 1px 0 #fff}
+  .case-empty h4{margin:0;font-size:16.5px;font-weight:800;letter-spacing:-.02em}
+  .case-empty p{margin:7px 0 0;font-size:14px;color:var(--ink2);line-height:1.6}
+  .lock{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--muted);background:#eef2f8;border:1px solid var(--line);
+    border-radius:999px;padding:4px 10px;margin:0 0 9px}
+  .case-quote{border-radius:20px;border:1px solid #dbe6ff;background:linear-gradient(160deg,#fff,#f4f8ff);padding:18px 17px;box-shadow:var(--sh-lift);
+    animation:pop .45s cubic-bezier(.2,.9,.25,1.05)}
+  .case-quote .q-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .case-quote h4{margin:10px 0 0;font-size:18px;font-weight:800;letter-spacing:-.025em;line-height:1.4}
+  .case-quote p{margin:6px 0 0;font-size:13.5px;color:var(--ink2);line-height:1.6}
+  .q-list{display:grid;gap:7px;margin:12px 0 0;padding:0;list-style:none}
+  .q-list li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:7px}
+  .q-list li b{font-weight:800;color:var(--ink)}
+  .q-list li span{color:var(--muted);font-weight:700;white-space:nowrap}
+
+  /* ── 노출 테스트 ─────────────────────── */
+  .sim-form{display:grid;gap:10px;margin:0}
+  .field{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 6px 4px 14px;
+    box-shadow:inset 0 1px 2px rgba(12,26,51,.03);transition:border-color .2s, box-shadow .2s}
+  .field:focus-within{border-color:#b9cbf0;box-shadow:0 0 0 4px rgba(37,88,232,.10)}
+  .field span{font-size:18px}
+  .field input{flex:1;min-width:0;border:0;background:none;padding:15px 0;font-size:16px;font-family:inherit;color:var(--ink);outline:none}
+  .field input::placeholder{color:#9aa8bd}
+  .sim-form .btn{width:100%}
+  .sim-note{margin:9px 0 0;font-size:12.5px;color:var(--muted);display:flex;gap:6px;align-items:flex-start}
+  .sim-note b{color:var(--ink2)}
+
+  .sim{margin-top:16px;border-radius:20px;border:1px solid #dbe6ff;background:linear-gradient(170deg,#ffffff,#f5f9ff);padding:16px 15px;
+    box-shadow:inset 0 1px 0 #fff, 0 20px 34px -28px rgba(37,88,232,.8)}
+  .sim-head{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;font-weight:800;color:var(--ink2)}
+  .sim-pct{font-size:15px;font-weight:800;color:var(--blue-d);font-variant-numeric:tabular-nums}
+  .bar{height:12px;border-radius:999px;background:#e6edf9;margin:10px 0 0;overflow:hidden;box-shadow:inset 0 1px 2px rgba(12,26,51,.06)}
+  .bar i{display:block;height:100%;width:0%;border-radius:999px;
+    background:linear-gradient(90deg,#2f66ff,#03c75a);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.45);transition:width .25s linear}
+  .sim-status{margin:9px 0 0;font-size:13.5px;font-weight:800;color:var(--ink);min-height:22px}
+  .sim-steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px}
+  .sim-steps li{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--muted);font-weight:700;transition:color .3s}
+  .sim-steps li .b{width:20px;height:20px;border-radius:50%;border:1.5px solid #cfd9e8;display:grid;place-items:center;font-size:11px;color:#9aa8bd;
+    background:#fff;flex:0 0 20px;transition:all .3s}
+  .sim-steps li.on{color:var(--ink)}
+  .sim-steps li.on .b{border-color:var(--blue);color:var(--blue);box-shadow:0 0 0 3px rgba(37,88,232,.10)}
+  .sim-steps li.done{color:var(--ink2)}
+  .sim-steps li.done .b{background:var(--naver);border-color:var(--naver);color:#fff}
+  .sim-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:13px 0 0;flex-wrap:wrap}
+  .sim-foot .tiny{font-size:12px;color:var(--muted);font-weight:700}
+  .linkbtn{border:0;background:none;padding:8px 4px;font-size:13px;font-weight:800;color:var(--blue);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+  .result{margin-top:16px;animation:pop .5s cubic-bezier(.2,.9,.25,1.05)}
+  .mock{border-radius:18px;border:1px solid #dfe6f2;background:#fff;overflow:hidden;box-shadow:var(--sh-lift);position:relative}
+  .mock-top{display:flex;align-items:center;gap:9px;padding:11px 12px;border-bottom:1px solid var(--line2);background:#fafcff}
+  .mock-logo{width:26px;height:26px;border-radius:8px;background:var(--naver);color:#fff;font-weight:800;font-size:15px;display:grid;place-items:center;flex:0 0 26px}
+  .mock-input{flex:1;min-width:0;background:#fff;border:1px solid #e0e7f2;border-radius:10px;padding:8px 11px;font-size:13.5px;font-weight:700;
+    color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;box-shadow:inset 0 1px 2px rgba(12,26,51,.03)}
+  .mock-tabs{display:flex;gap:14px;padding:10px 13px 0;font-size:12.5px;font-weight:700;color:var(--muted);overflow:hidden;white-space:nowrap}
+  .mock-tabs b{color:var(--ink);position:relative;padding-bottom:8px}
+  .mock-tabs b::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.5px;border-radius:2px;background:var(--ink)}
+  .mock-row{display:flex;gap:11px;padding:13px;border-top:1px solid var(--line2);align-items:flex-start}
+  .mock-av{width:30px;height:30px;border-radius:50%;flex:0 0 30px;background:linear-gradient(150deg,#3f72ff,#1a3ec0);color:#fff;font-size:12px;font-weight:800;
+    display:grid;place-items:center}
+  .mock-body{min-width:0;flex:1}
+  .mock-blog{font-size:11.5px;font-weight:800;color:var(--muted)}
+  .mock-title{margin:3px 0 0;font-size:14.5px;font-weight:800;color:#1a5fd0;line-height:1.4;letter-spacing:-.02em}
+  .mock-snip{margin:4px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .mock-thumb{width:74px;height:74px;border-radius:12px;flex:0 0 74px;background:linear-gradient(150deg,#e7eefb,#d9e6f9);display:grid;place-items:center;font-size:22px}
+  .mock-badge{position:absolute;right:10px;top:52px;transform:rotate(-6deg);background:linear-gradient(180deg,#0ad168,#02a94b);color:#fff;
+    font-size:12.5px;font-weight:800;padding:6px 11px;border-radius:999px;box-shadow:0 10px 18px -10px rgba(3,199,90,.95);
+    animation:stamp .5s .1s cubic-bezier(.2,1.5,.4,1) both}
+  @keyframes stamp{from{transform:rotate(-16deg) scale(.4);opacity:0}to{transform:rotate(-6deg) scale(1);opacity:1}}
+  .mock-flag{position:absolute;left:10px;top:54px;background:rgba(12,26,51,.78);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.02em;
+    padding:4px 8px;border-radius:6px}
+  .mock-cap{margin:8px 2px 0;font-size:11.5px;color:var(--muted);display:flex;gap:6px;align-items:flex-start}
+
+  .contract{margin-top:12px;display:grid;gap:9px;grid-template-columns:1fr 1fr}
+  .ct{border-radius:16px;padding:14px 13px;border:1px solid var(--line);background:#fff;box-shadow:var(--sh)}
+  .ct b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+  .ct span{display:block;margin-top:4px;font-size:12px;color:var(--muted);font-weight:700}
+  .ct.zero b{color:#0f7a45}
+  .ct.one{background:linear-gradient(160deg,#fffdf5,#fdf6e4);border-color:#efdfb3}
+  .ct.one b{color:#8a5f13}
+  .ct-ic{font-size:18px;margin-bottom:6px;display:block}
+
+  /* ── 단계 완료 / 마무리 ───────────────── */
+  .step-next{margin:15px 0 0;display:none;align-items:center;gap:11px;flex-wrap:wrap;background:var(--naver-soft);border:1px solid #c7efd7;
+    border-radius:16px;padding:12px 14px;animation:pop .4s ease}
+  .step-next.show{display:flex}
+  .step-next p{margin:0;font-size:13.5px;font-weight:800;color:#0a6b39;flex:1 1 180px}
+  .step-next .btn{min-height:46px;font-size:14px}
+
+  .finish{margin-top:20px;border-radius:26px;padding:22px 20px;color:#fff;position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#12307f 0%,#1f4bd8 52%,#0b8f52 128%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.18), 0 26px 50px -30px rgba(15,40,120,.9);display:none}
+  .finish.show{display:block;animation:pop .5s ease}
+  .finish h3{margin:0;font-size:clamp(20px,3vw,24px);font-weight:800;letter-spacing:-.03em;line-height:1.35}
+  .finish p{margin:9px 0 0;font-size:14.5px;color:#dbe5ff;line-height:1.65}
+  .finish .checks{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+  .finish .checks span{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;background:rgba(255,255,255,.15);
+    border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 11px}
+  .finish .btn{margin-top:16px;min-height:52px}
+
+  /* ── 갤러리 ─────────────────────────── */
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;font-size:13.5px;font-weight:800;color:var(--ink2);
+    cursor:pointer;min-height:42px;box-shadow:0 1px 2px rgba(12,26,51,.04);transition:all .18s}
+  .chip:hover{border-color:#c9d6ec}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 10px 20px -14px rgba(12,26,51,.9)}
+  .chip em{font-style:normal;opacity:.65;font-weight:800;margin-left:4px;font-size:12px}
+  .gallery{display:grid;gap:13px}
+  .gcard{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--sh);text-align:left;padding:0;border-width:1px;
+    display:flex;flex-direction:column;animation:pop .4s ease}
+  .gcard .g-top{display:flex;align-items:center;gap:8px;padding:12px 13px 9px;flex-wrap:wrap}
+  .gcard h3{margin:0;padding:0 13px;font-size:16.5px;font-weight:800;letter-spacing:-.025em;line-height:1.4}
+  .gcard h3 small{display:block;margin-top:2px;font-size:11.5px;font-weight:700;color:var(--muted)}
+  .g-btn{border:0;background:#eef2f8;padding:0;margin:10px 0 0;cursor:zoom-in;display:block;width:100%;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+  .g-btn img{width:100%;height:auto;display:block;transition:transform .4s ease}
+  .g-btn:hover img{transform:scale(1.015)}
+  .g-foot{padding:10px 13px 13px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .g-foot span{font-size:11.5px;color:var(--muted);font-weight:700}
+  .g-foot a{font-size:12.5px;font-weight:800;color:var(--blue);text-decoration:none}
+
+  /* 안내 */
+  .note{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:18px 17px 16px;margin-top:16px}
+  .note h3{margin:0 0 9px;font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+  .note ul{margin:0;padding-left:17px;font-size:14px;color:var(--ink2);line-height:1.65}
+  .note li+li{margin-top:6px}
+  .tbl-wrap{overflow-x:auto;margin-top:12px;border:1px solid var(--line);border-radius:14px;background:#fff}
+  .tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:420px}
+  .tbl th,.tbl td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line2)}
   .tbl th{background:#f7f9fd;font-size:11.5px;color:var(--muted);font-weight:800;letter-spacing:.02em;white-space:nowrap}
   .tbl td:first-child{font-weight:700}
   .tbl tr:last-child td{border-bottom:0}
-  .rk{display:inline-block;min-width:26px;text-align:center;font-weight:800;font-size:12px;border-radius:8px;padding:2px 7px;background:var(--naver-soft);color:#0a7a3b}
+  .rk{display:inline-block;min-width:28px;text-align:center;font-weight:800;font-size:11.5px;border-radius:8px;padding:2px 6px;background:var(--naver-soft);color:#0a7a3b}
   .rk.r2{background:var(--blue-soft);color:var(--blue)}
   .rk.r3{background:#f1f3f8;color:var(--ink2)}
 
-  /* 안내 */
-  .note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 16px 14px;margin-top:14px}
-  .note h3{margin:0 0 8px;font-size:14.5px;font-weight:800}
-  .note ol,.note ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
-  .note li+li{margin-top:5px}
-  .how{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:12px}
-  .how div{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:10px 11px;font-size:12.5px;font-weight:700;color:var(--ink2)}
-  .how div b{display:block;font-size:16px;color:var(--blue);margin-bottom:2px}
+  .how{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .how div{background:linear-gradient(160deg,#fff,#f7faff);border:1px solid var(--line);border-radius:14px;padding:12px 13px;font-size:13px;font-weight:700;color:var(--ink2)}
+  .how div b{display:block;font-size:17px;color:var(--blue);margin-bottom:3px;font-weight:800}
+  .how div span{display:block;font-size:12px;color:var(--muted);font-weight:600;margin-top:2px}
 
   /* 연락 */
-  .contact{background:linear-gradient(160deg,#12307f,#2550e0);color:#fff;border-radius:22px;padding:22px 20px;margin-top:16px;box-shadow:var(--shadow-lift)}
-  .contact h2{color:#fff;font-size:20px}
-  .contact p{margin:8px 0 0;font-size:14px;color:#dbe4ff}
-  .contact .offer-line{display:inline-block;margin:11px 0 0;padding:9px 14px;border-radius:12px;
-    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
-    font-size:14.5px;color:#fff;letter-spacing:-0.01em}
+  .contact{background:linear-gradient(155deg,#12307f,#2550e0 62%,#14654a);color:#fff;border-radius:26px;padding:26px 22px;margin-top:18px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.16), 0 30px 54px -30px rgba(15,40,120,.95);position:relative;overflow:hidden}
+  .contact::after{content:"";position:absolute;right:-60px;top:-80px;width:260px;height:260px;border-radius:50%;
+    background:radial-gradient(circle,rgba(3,199,90,.35),transparent 70%);filter:blur(4px)}
+  .contact h2{color:#fff;font-size:clamp(21px,3.2vw,26px);position:relative}
+  .contact p{margin:9px 0 0;font-size:14.5px;color:#dbe4ff;line-height:1.65;position:relative}
+  .contact .offer-line{display:inline-block;margin:13px 0 0;padding:11px 15px;border-radius:14px;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+    font-size:15px;color:#fff;letter-spacing:-.02em;position:relative}
   .contact .offer-line b{background:none;color:#ffe6a8}
-  .contact .cap-links{margin-top:14px}
-  .contact .btn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
-  .contact .btn.pri{background:var(--naver);border-color:var(--naver)}
-  footer{margin-top:30px;padding:20px 0 34px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  .contact .cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px;position:relative}
+  .contact .btn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff}
+  .contact .btn.pri{background:linear-gradient(180deg,#0ad168,#02a94b);border-color:#02a04a;color:#fff}
+
+  footer{margin-top:34px;padding:22px 0 40px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
   footer a{color:var(--muted)}
-  @media (min-width:760px){
-    .hero{padding-top:44px}
-    h1{font-size:38px}
-    .lead{font-size:16px}
-    .cards.two{grid-template-columns:1fr 1fr}
-    .stat b{font-size:25px}
+  footer b{color:var(--ink2)}
+
+  /* 토스트 */
+  .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);z-index:80;display:flex;align-items:center;gap:9px;
+    background:rgba(12,26,51,.94);color:#fff;font-size:13.5px;font-weight:800;padding:12px 16px;border-radius:14px;
+    box-shadow:0 20px 40px -18px rgba(12,26,51,.9);opacity:0;pointer-events:none;transition:opacity .3s, transform .3s;max-width:calc(100vw - 32px)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .toast .t-ic{width:22px;height:22px;border-radius:50%;background:var(--naver);display:grid;place-items:center;font-size:12px}
+
+  /* 라이트박스 */
+  .lb{position:fixed;inset:0;z-index:100;display:none;background:rgba(8,15,28,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    padding:16px;overflow:auto}
+  .lb.show{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+  .lb figure{margin:0;max-width:1100px;width:100%;display:flex;flex-direction:column;gap:10px;align-items:center}
+  .lb img{max-width:100%;max-height:76vh;width:auto;border-radius:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);background:#fff}
+  .lb figcaption{color:#cfd9ea;font-size:13px;font-weight:700;text-align:center;line-height:1.5}
+  .lb-close{position:fixed;right:14px;top:14px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.14);color:#fff;font-size:20px;cursor:pointer;display:grid;place-items:center}
+  .lb-nav{display:flex;gap:10px;align-items:center}
+  .lb-nav button{min-height:46px;min-width:46px;padding:0 16px;border-radius:12px;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.12);color:#fff;font-size:14px;font-weight:800;cursor:pointer}
+  .lb-nav button[disabled]{opacity:.4;cursor:default}
+  .lb-count{color:#cfd9ea;font-size:13px;font-weight:800;min-width:64px;text-align:center}
+
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease, transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+    .reveal{opacity:1;transform:none}
   }
-  @media (max-width:480px){
-    .brand-kicker{display:none}
+
+  @media (min-width:640px){
+    .gallery{grid-template-columns:1fr 1fr}
+    .how{grid-template-columns:repeat(4,1fr)}
+    .flips{gap:16px}
+  }
+  @media (min-width:900px){
+    .wrap{padding:0 24px}
+    .hero{padding:44px 0 10px}
+    .hero-grid{grid-template-columns:1.06fr .94fr;gap:34px}
+    .stage{display:block}
+    .mission{padding:26px 24px 22px}
+    .flips{grid-template-columns:1fr 1fr}
+    .cats{grid-template-columns:repeat(4,1fr)}
+    .sim-form{grid-template-columns:1fr auto;align-items:stretch}
+    .sim-form .btn{width:auto;white-space:nowrap}
+    .finish{padding:28px 26px}
+    h2{letter-spacing:-0.035em}
+  }
+  @media (max-width:900px){
+    .stage{display:block;max-width:420px;margin:2px auto 0;padding:10px 4px 18px}
+    .shot.s2{display:none}
+    .shot.s1{transform:rotate(-1.5deg)}
+    .stage-cap{bottom:2px}
   }
   @media (max-width:560px){
     .offer-seal{display:none}
+    .brand-kicker{display:none}
+    .top-cta{display:none}
+    .progress-pill{font-size:12px;padding:6px 11px 6px 9px}
+    .cats{gap:8px}
+    .cat{min-height:92px;padding:12px}
+    .cat b{font-size:14.5px}
+    .contract{grid-template-columns:1fr}
+    .face{min-height:270px}
+    .finish .checks span{font-size:11.5px}
   }
-  @media (max-width:420px){
-    h1{font-size:26px}
-    .offer{padding:21px 15px 17px}
-    .offer-line{font-size:16px}
-    .stat b{font-size:19px}
-    .how{grid-template-columns:1fr 1fr}
-    .kw{font-size:17px}
+  @media (max-width:400px){
+    .stat b{font-size:20px}
+    .stat{padding:11px 10px}
+    .mock-thumb{width:60px;height:60px;flex-basis:60px}
   }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
 
+<!-- ── 상단 바 ───────────────────────────── -->
 <div class="topbar">
   <div class="topbar-in">
-    <a class="brand" href="./">
-      <span class="mark">솔</span>
+    <a class="brand" href="./" aria-label="포항 맛집·카페 내돈내산 노트">
+      <span class="mark" aria-hidden="true">솔</span>
       <span>
         <span class="brand-kicker">Naver Blog · Soljik Consumer</span>
         <span class="brand-name">포항 맛집·카페 내돈내산 노트</span>
       </span>
     </a>
-    <a class="top-cta" href="https://blog.naver.com/perfume7942" target="_blank" rel="noopener">블로그 바로가기 ↗</a>
+    <div class="top-right">
+      <span class="progress-pill" id="progressPill" aria-live="polite">
+        체험 <b id="missionCount">0</b>/3
+        <span class="dots" aria-hidden="true"><i id="dotA"></i><i id="dotB"></i><i id="dotC"></i></span>
+      </span>
+      <a class="top-cta" href="#offer">1만 원 제안 보기</a>
+    </div>
   </div>
 </div>
 
 <main id="main" class="wrap">
 
+  <!-- ── 히어로 ─────────────────────────── -->
   <div class="hero">
-    <span class="kicker"><i></i>2026년 12월 11일 · 모바일 네이버에서 직접 확인</span>
-    <h1>사장님, <em>네이버 검색 1위</em>에<br>노출되는 후기를 씁니다</h1>
+    <div class="hero-grid">
+      <div>
+        <span class="kicker"><i></i>2026년 12월 13일 · 모바일 네이버에서 직접 확인</span>
+        <h1>사장님, <em>네이버 검색 1위</em>에<br>노출되는 후기를 씁니다</h1>
+        <p class="lead">
+          포항 북구·영일대를 중심으로 맛집·뷰티·놀거리를 직접 다녀와 쓰는
+          「포항 맛집·카페 내돈내산 노트(솔직컨슈머)」입니다.
+          아래에서 <b>세 가지만 눌러 보시면</b>, 제가 어떤 순서로 글을 쓰고 어떻게 1위를 확인하는지
+          30초 안에 보실 수 있어요.
+        </p>
+        <div class="hero-btns">
+          <a class="btn pri" href="#mission1">1위 체험 시작하기 <span aria-hidden="true">↓</span></a>
+          <a class="btn ghost" href="#gallery">실제 캡처 먼저 보기</a>
+        </div>
+        <div class="stats">
+          <div class="stat naver"><b>5</b><span>블로그 탭 1위 키워드</span></div>
+          <div class="stat"><b>6</b><span>2~3위 키워드</span></div>
+          <div class="stat"><b>12.13</b><span>직접 확인한 날</span></div>
+        </div>
+      </div>
 
-    <div class="offer">
+      <div class="stage" aria-hidden="true">
+        <span class="float-badge">✓ 블로그 탭 1위</span>
+        <div class="shot s2">
+          <img src="assets/naver-rank/01-smile-parkgolf-card.jpg?v=20261213" alt="">
+        </div>
+        <div class="shot s1">
+          <img src="assets/naver-rank/07-laserarena-pohangjeom-card.jpg?v=20261213" alt="">
+        </div>
+        <span class="stage-cap">모바일 네이버 · 검색창 + 블로그 탭 캡처</span>
+      </div>
+    </div>
+
+    <!-- 1만 원 제안 -->
+    <div class="offer" id="offer">
       <span class="offer-tag"><i></i>1만 원 제안</span>
       <div class="offer-body">
         <p class="offer-eyebrow">나 이렇게 노출시키고 있어요.</p>
         <p class="offer-line">방문 후기도 검색에 노출되면, <b>딱 1만 원</b>만 주세요.</p>
-        <p class="offer-sub">글이 실제로 검색에 나온 걸 확인하신 뒤에 말씀 주시면 됩니다.</p>
+        <p class="offer-sub">글이 실제로 검색에 나온 걸 <b>확인하신 뒤에</b> 말씀 주시면 됩니다. 노출이 안 되면 0원입니다.</p>
       </div>
       <span class="offer-seal" aria-hidden="true"><b>1만</b><span>원</span></span>
     </div>
-
-    <p class="lead">
-      안녕하세요, 포항 북구·영일대를 중심으로 맛집·뷰티·숙소를 직접 다녀와 쓰는 블로그
-      「포항 맛집·카페 내돈내산 노트(솔직컨슈머)」입니다. 아래 화면은 모두 <b>제가 쓴 글이 실제로
-      모바일 네이버 검색에 나온 순서</b>를 그대로 캡처한 것입니다. 검색어와 결과를 함께 보실 수 있게
-      잘라 두었고, 캡처를 누르면 원본 크기로 보실 수 있어요.
-    </p>
-    <div class="stats">
-      <div class="stat naver"><b>3</b><span>블로그 탭 1위 키워드</span></div>
-      <div class="stat"><b>6</b><span>2~3위 키워드</span></div>
-      <div class="stat"><b>12.11</b><span>직접 확인한 날</span></div>
-    </div>
   </div>
 
-  <section id="top1">
+  <!-- ── 체험 1 · 카드 뒤집기 ────────────── -->
+  <section id="mission1">
     <div class="sec-head">
-      <div class="sec-num"><i>Section 01</i><u></u></div>
-      <h2>네이버 블로그 탭 1위</h2>
-      <p>같은 글 하나가 서로 다른 검색어에서 1위에 올라 있습니다. (GTR 스마일 파크골프 스크린 · 포항 양덕동)</p>
+      <div class="sec-num"><i>체험 01 · 카드 뒤집기</i><u></u></div>
+      <h2>어디에 돈을 내는지부터 비교해 보세요</h2>
+      <p>두 카드를 <b>눌러서 뒤집어</b> 보세요. 지금은 카드가 엎어져 있습니다.</p>
     </div>
-    <div class="cards" id="rank1"></div>
+
+    <div class="mission">
+      <div class="m-head">
+        <span class="m-no">STEP 1</span>
+        <h3 class="m-title">일반 체험단 vs 솔직컨슈머</h3>
+        <span class="m-state" id="state1">시작 전</span>
+      </div>
+
+      <div class="flips">
+        <button class="flip" id="flipA" type="button" aria-pressed="false" aria-label="일반 체험단 카드 뒤집기">
+          <span class="faces">
+            <span class="face front">
+              <span class="f-tag">일반 체험단</span>
+              <span class="f-title">먼저 결제하고,<br>노출은 운에 맡깁니다</span>
+              <span class="f-desc">글은 올라가지만, 내 가게가 검색에 뜨는지는 아무도 약속하지 않습니다.</span>
+              <span class="f-hint"><span class="tap" aria-hidden="true">↻</span>눌러서 뒤집기</span>
+            </span>
+            <span class="face back no" aria-hidden="true">
+              <span class="b-title">일반 체험단의 실제 순서</span>
+              <span class="b-list">
+                <span class="b-row"><span class="ic">1</span><span><b>선결제</b> — 글을 쓰기 전에 비용부터 냅니다.</span></span>
+                <span class="b-row"><span class="ic">2</span><span><b>노출 보장 없음</b> — 검색 노출은 계약에 없습니다.</span></span>
+                <span class="b-row"><span class="ic">3</span><span><b>결과 확인 안 됨</b> — 순위가 궁금해도 확인해 주는 곳은 드뭅니다.</span></span>
+              </span>
+              <span class="f-note">글은 남지만, 손님이 찾아올지는 알 수 없습니다.</span>
+            </span>
+          </span>
+        </button>
+
+        <button class="flip alt" id="flipB" type="button" aria-pressed="false" aria-label="솔직컨슈머 카드 뒤집기">
+          <span class="faces">
+            <span class="face front">
+              <span class="f-tag">솔직컨슈머</span>
+              <span class="f-title">검색에 뜬 걸 확인하고,<br>딱 1만 원</span>
+              <span class="f-desc">방문 후기 글이 실제 검색에 노출된 걸 보신 뒤에만 비용을 받습니다.</span>
+              <span class="f-hint"><span class="tap" aria-hidden="true">↻</span>눌러서 뒤집기</span>
+            </span>
+            <span class="face back ok" aria-hidden="true">
+              <span class="b-title">제가 일하는 순서</span>
+              <span class="b-list">
+                <span class="b-row"><span class="ic">1</span><span><b>후불 1만 원</b> — 노출을 확인하신 뒤에만 받습니다.</span></span>
+                <span class="b-row"><span class="ic">2</span><span><b>같이 확인</b> — 검색창과 블로그 탭을 함께 캡처해 보내 드립니다.</span></span>
+                <span class="b-row"><span class="ic">3</span><span><b>안 되면 0원</b> — 노출이 안 되면 비용은 없습니다.</span></span>
+              </span>
+              <span class="f-note">순위는 날마다 바뀌니, 확인한 날짜를 캡처에 같이 적습니다.</span>
+            </span>
+          </span>
+        </button>
+      </div>
+
+      <div class="step-next" id="next1">
+        <p>✓ 두 카드 다 보셨어요. 다음은 <b>실제 포항 매장 기록</b>입니다.</p>
+        <a class="btn naver" href="#mission2">다음 단계로 <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
   </section>
 
-  <section id="top23">
+  <!-- ── 체험 2 · 업종 선택 ──────────────── -->
+  <section id="mission2">
     <div class="sec-head">
-      <div class="sec-num"><i>Section 02</i><u></u></div>
-      <h2>2~3위 상위 노출</h2>
-      <p>같은 기간에 2위·3위로 올라 있는 키워드입니다. 1위 자리는 매일 새 글이 올라오며 바뀌기 때문에, 확인한 날짜를 함께 적었습니다.</p>
+      <div class="sec-num"><i>체험 02 · 새 알림 열기</i><u></u></div>
+      <h2>사장님 업종을 눌러 보세요</h2>
+      <p>포항 매장에서 <b>실제로 확인한 1위·상위 노출 기록</b>이 열립니다.</p>
     </div>
-    <div class="cards two" id="rank23"></div>
-    <div style="margin-top:14px">
-      <table class="tbl">
-        <thead>
-          <tr><th>검색어</th><th>순위</th><th>글 (가게)</th></tr>
-        </thead>
-        <tbody id="rankTable"></tbody>
-      </table>
+
+    <div class="mission">
+      <div class="m-head">
+        <span class="m-no">STEP 2</span>
+        <h3 class="m-title">새 알림 &amp; 업종 선택</h3>
+        <span class="m-state" id="state2">시작 전</span>
+      </div>
+
+      <button class="notif" id="notifBtn" type="button" aria-expanded="false" aria-controls="catPanel">
+        <span class="notif-ic" aria-hidden="true">🔔</span>
+        <span class="notif-tx">
+          <span class="notif-top"><span class="notif-dot" aria-hidden="true"></span>새 알림 1건 · 방금</span>
+          <span class="notif-main">포항 사장님, 확인된 1위 기록 5건이 도착했어요</span>
+          <span class="notif-sub">업종을 고르면 사례와 캡처가 바로 열립니다</span>
+        </span>
+        <span class="notif-go" id="notifGo">열기</span>
+      </button>
+
+      <div class="cat-panel" id="catPanel" hidden>
+        <p class="cat-lead">사장님 가게는 어디에 가까운가요?</p>
+        <div class="cats" role="group" aria-label="업종 선택">
+          <button class="cat" type="button" data-cat="food" aria-pressed="false">
+            <span class="cat-ic" aria-hidden="true">🍖</span>
+            <b>음식·고기집</b>
+            <small>2~3위 확인</small>
+          </button>
+          <button class="cat" type="button" data-cat="cafe" aria-pressed="false">
+            <span class="cat-ic" aria-hidden="true">☕</span>
+            <b>카페·디저트</b>
+            <small>첫 사례 모집</small>
+          </button>
+          <button class="cat" type="button" data-cat="beauty" aria-pressed="false">
+            <span class="cat-ic" aria-hidden="true">💄</span>
+            <b>뷰티·케어</b>
+            <small>1위 이력</small>
+          </button>
+          <button class="cat" type="button" data-cat="play" aria-pressed="false">
+            <span class="cat-ic" aria-hidden="true">🎯</span>
+            <b>체험·놀거리</b>
+            <small>1위 5건</small>
+          </button>
+        </div>
+        <div class="case-out" id="caseOut" aria-live="polite"></div>
+      </div>
+
+      <div class="step-next" id="next2">
+        <p>✓ 실제 기록을 확인하셨어요. 이제 <b>사장님 가게로</b> 한 번 돌려 보세요.</p>
+        <a class="btn naver" href="#mission3">마지막 단계로 <span aria-hidden="true">↓</span></a>
+      </div>
     </div>
+  </section>
+
+  <!-- ── 체험 3 · 노출 테스트 ────────────── -->
+  <section id="mission3">
+    <div class="sec-head">
+      <div class="sec-num"><i>체험 03 · 노출 테스트</i><u></u></div>
+      <h2>내 가게로 한 번 돌려 보세요</h2>
+      <p>가게 이름을 넣고 버튼을 누르면, 제가 일하는 순서 그대로 진행됩니다.</p>
+    </div>
+
+    <div class="mission">
+      <div class="m-head">
+        <span class="m-no">STEP 3</span>
+        <h3 class="m-title">검색 노출 시뮬레이션</h3>
+        <span class="m-state" id="state3">시작 전</span>
+      </div>
+      <p class="m-sub">노출이 <b>안 되면 0원</b>, 확인되면 <b>1만 원</b>. 순서만 먼저 보세요.</p>
+
+      <form class="sim-form" id="simForm" novalidate>
+        <label class="field" for="shopInput">
+          <span aria-hidden="true">🏪</span>
+          <input id="shopInput" type="text" maxlength="24" autocomplete="off"
+                 placeholder="예: 양덕동 숯불 고기집">
+        </label>
+        <button class="btn pri" id="runBtn" type="submit">내 가게 검색 노출 테스트하기</button>
+      </form>
+      <p class="sim-note"><span aria-hidden="true">💡</span><span>가게 이름을 안 쓰셔도 돼요. 비워 두면 <b>「사장님 가게」</b>로 진행합니다.</span></p>
+
+      <div class="sim" id="sim" hidden>
+        <div class="sim-head"><span>내 가게 노출 테스트</span><span class="sim-pct" id="simPct">0%</span></div>
+        <div class="bar" role="progressbar" aria-label="노출 테스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="simBarWrap"><i id="simBar"></i></div>
+        <p class="sim-status" id="simStatus">준비 중</p>
+        <ol class="sim-steps" id="simSteps">
+          <li data-at="8"><span class="b">1</span>키워드 선정 <span style="color:#9aa8bd;font-weight:600">— 지역 + 업종</span></li>
+          <li data-at="38"><span class="b">2</span>사진·원고 작성 <span style="color:#9aa8bd;font-weight:600">— 직접 다녀온 후기</span></li>
+          <li data-at="66"><span class="b">3</span>네이버 블로그 발행</li>
+          <li data-at="92"><span class="b">4</span>블로그 탭 1위 확인</li>
+        </ol>
+        <div class="sim-foot">
+          <span class="tiny">기다리기 길면 빨리 감기 하세요</span>
+          <button class="linkbtn" id="skipBtn" type="button">빨리 감기 ⏩</button>
+        </div>
+      </div>
+
+      <div class="result" id="simResult" hidden>
+        <div class="mock">
+          <div class="mock-top">
+            <span class="mock-logo" aria-hidden="true">N</span>
+            <span class="mock-input" id="mockKw">사장님 가게</span>
+            <span style="font-size:16px" aria-hidden="true">🔍</span>
+          </div>
+          <div class="mock-tabs"><b>블로그</b><span>카페</span><span>클립</span><span>이미지</span><span>지도</span></div>
+          <span class="mock-flag">예시 화면</span>
+          <span class="mock-badge">1위</span>
+          <div class="mock-row">
+            <span class="mock-av" aria-hidden="true">솔</span>
+            <div class="mock-body">
+              <div class="mock-blog">포항 맛집·카페 내돈내산 노트 · 방금</div>
+              <p class="mock-title" id="mockTitle">포항 사장님 가게, 직접 다녀온 솔직후기</p>
+              <p class="mock-snip">가게 외관부터 메뉴판, 음식, 자리까지 그대로 담았습니다. 위치·영업시간·주차까지 한 번에 보이게 적었어요.</p>
+            </div>
+            <span class="mock-thumb" aria-hidden="true">📷</span>
+          </div>
+        </div>
+        <p class="mock-cap"><span aria-hidden="true">ℹ️</span><span>지금 보신 화면은 <b>체험용 예시</b>입니다. 실제 순위는 그날 검색해서 캡처로 보여 드립니다.</span></p>
+
+        <div class="contract">
+          <div class="ct zero">
+            <span class="ct-ic" aria-hidden="true">🚫</span>
+            <b>노출이 안 되면 0원</b>
+            <span>확인했는데 안 보이면 비용 없음</span>
+          </div>
+          <div class="ct one">
+            <span class="ct-ic" aria-hidden="true">💛</span>
+            <b>노출 확인 후 1만 원</b>
+            <span>사장님 화면에서 확인한 뒤에</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="step-next" id="next3">
+        <p>✓ 세 단계 다 해 보셨어요. 남은 건 <b>사장님 가게 이름</b>뿐입니다.</p>
+        <a class="btn naver" href="#contact">가게 이름 보내기 <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+
+    <div class="finish" id="finish">
+      <h3>체험 완료! 30초면 충분했죠 🙌</h3>
+      <p>제가 드리는 건 예쁜 말이 아니라, <b>사장님 휴대폰으로 직접 확인할 수 있는 화면</b>입니다.<br>가게 이름·주소·방문 가능한 기간만 알려 주시면, 먼저 현재 노출 상태를 확인해서 알려 드립니다.</p>
+      <div class="checks">
+        <span>✓ 카드 뒤집기</span><span>✓ 업종별 실제 기록</span><span>✓ 노출 테스트</span>
+      </div>
+      <a class="btn naver" href="mailto:perfume7942@naver.com?subject=%5B%EC%B2%B4%ED%97%98%EB%8B%A8%20%EB%AC%B8%EC%9D%98%5D%20%EA%B0%80%EA%B2%8C%20%EC%9D%B4%EB%A6%84%20%2F%20%EC%A3%BC%EC%86%8C%20%EB%B3%B4%EB%82%B4%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4">메일로 가게 이름 보내기</a>
+    </div>
+  </section>
+
+  <!-- ── 실제 캡처 ───────────────────────── -->
+  <section id="gallery">
+    <div class="sec-head">
+      <div class="sec-num"><i>실제 기록 · 갤러리</i><u></u></div>
+      <h2>직접 검색해서 캡처한 1위 화면</h2>
+      <p>검색창과 블로그 탭이 <b>함께 보이도록</b> 잘랐습니다. 캡처를 누르면 크게 볼 수 있어요.</p>
+    </div>
+
+    <div class="chips" role="group" aria-label="순위 필터">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">전체 <em>7장</em></button>
+      <button class="chip" type="button" data-filter="1" aria-pressed="false">1위 <em>5장</em></button>
+      <button class="chip" type="button" data-filter="23" aria-pressed="false">2~3위 <em>2장</em></button>
+    </div>
+
+    <div class="gallery" id="galleryGrid"></div>
+
     <div class="note">
       <h3>순위를 읽는 방법</h3>
       <ul>
         <li>네이버는 검색어마다 <b>블로그 영역</b>과 <b>통합검색(전체) 영역</b>의 순서가 다릅니다. 위 숫자는 <b>모바일 네이버 · 블로그 탭 · 관련도순</b> 기준입니다.</li>
-        <li>순위는 검색 시점·기기·지역·검색 개인화에 따라 달라질 수 있습니다. 특정 날짜에 확인한 값을 그대로 적었습니다.</li>
-        <li>1위 자리는 새 글이 올라오면 바뀝니다. 순위가 바뀌면 이 페이지도 다시 확인해 고치겠습니다.</li>
+        <li>순위는 검색 시점·기기·지역·개인화에 따라 달라질 수 있습니다. 확인한 날짜를 캡처에 그대로 적었습니다.</li>
+        <li>1위 자리는 새 글이 올라오면 바뀝니다. 바뀌면 이 페이지도 다시 확인해서 고칩니다.</li>
       </ul>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>검색어</th><th>순위</th><th>글 (가게)</th></tr></thead>
+          <tbody id="rankTable"></tbody>
+        </table>
+      </div>
     </div>
   </section>
 
+  <!-- ── 이렇게 씁니다 ──────────────────── -->
   <section id="how">
     <div class="sec-head">
-      <div class="sec-num"><i>Section 03</i><u></u></div>
-      <h2>이렇게 쓰고, 이렇게 확인했습니다</h2>
-      <p>사진과 정보를 그대로 담는 방식이 검색에서 오래 살아남는 글을 만듭니다.</p>
+      <div class="sec-num"><i>이렇게 쓰고, 이렇게 확인합니다</i><u></u></div>
+      <h2>사진과 정보를 그대로 담습니다</h2>
+      <p>검색에서 오래 살아남는 글은 결국 <b>직접 다녀온 기록</b>입니다.</p>
     </div>
     <div class="note">
       <h3>글 한 편의 구성</h3>
@@ -270,7 +833,7 @@
         <div><b>출처</b>메뉴·가격·영업시간</div>
         <div><b>영상</b>숏폼 클립 함께</div>
       </div>
-      <ul style="margin-top:12px">
+      <ul style="margin-top:13px">
         <li>가게 외관 → 메뉴판 → 음식 → 좌석 순서로, 손님이 그대로 따라갈 수 있게 씁니다.</li>
         <li>검색어는 손님이 실제로 치는 <b>지역 + 업종</b> 조합(예: 포항 창포동 속눈썹펌, 영일대 파티룸)으로 잡습니다.</li>
         <li>협찬·체험단은 글 첫머리에 <b>제공 내역</b>을 밝히고, 아쉬웠던 점도 한 줄은 남깁니다.</li>
@@ -279,85 +842,122 @@
     </div>
   </section>
 
+  <!-- ── 연락 ───────────────────────────── -->
   <section id="contact">
     <div class="contact">
       <h2>사장님 가게도 한 번 다녀와서 써 보겠습니다</h2>
       <p class="offer-line">방문 후기도 검색에 노출되면, <b>딱 1만 원</b>만 주세요.</p>
       <p>가게 이름·주소·방문 가능한 기간만 알려 주시면 됩니다. 상위에 노출되는지는 검색어와 경쟁 글에 따라 달라지므로, 먼저 현재 노출 상태를 확인해 드리고 가능한 키워드를 같이 정합니다.</p>
-      <div class="cap-links">
-        <a class="btn pri" href="https://blog.naver.com/perfume7942" target="_blank" rel="noopener">블로그 보기 ↗</a>
-        <a class="btn" href="mailto:perfume7942@naver.com">메일 보내기</a>
+      <div class="cta">
+        <a class="btn pri" href="mailto:perfume7942@naver.com?subject=%5B%EC%B2%B4%ED%97%98%EB%8B%A8%20%EB%AC%B8%EC%9D%98%5D%20%EA%B0%80%EA%B2%8C%20%EC%9D%B4%EB%A6%84%20%2F%20%EC%A3%BC%EC%86%8C%20%EB%B3%B4%EB%82%B4%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4">메일로 가게 이름 보내기</a>
+        <a class="btn" href="https://blog.naver.com/perfume7942" target="_blank" rel="noopener">블로그 보기 ↗</a>
         <a class="btn" href="./">블로그 리포트 보기</a>
       </div>
     </div>
   </section>
 
   <footer>
-    포항 맛집·카페 내돈내산 노트 (솔직컨슈머) · blog.naver.com/perfume7942<br>
-    위 순위는 2026년 12월 11일 밤 모바일 네이버에서 직접 검색해 캡처한 값입니다. 검색 시점·지역·기기·개인화에 따라 달라질 수 있습니다.
+    <b>포항 맛집·카페 내돈내산 노트 (솔직컨슈머)</b> · blog.naver.com/perfume7942<br>
+    위 순위는 2026년 12월 11일·12일·13일 모바일 네이버에서 직접 검색해 캡처한 값입니다. 검색 시점·지역·기기·개인화에 따라 달라질 수 있습니다.<br>
+    페이지 안의 노출 테스트는 체험용 시뮬레이션이며, 실제 결과를 대신하지 않습니다.
   </footer>
 </main>
 
+<!-- 토스트 -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="t-ic" aria-hidden="true">✓</span><span id="toastText">완료</span>
+</div>
+
+<!-- 라이트박스 -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="캡처 크게 보기">
+  <button class="lb-close" id="lbClose" type="button" aria-label="닫기">✕</button>
+  <figure>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <div class="lb-nav">
+    <button id="lbPrev" type="button" aria-label="이전 캡처">‹ 이전</button>
+    <span class="lb-count" id="lbCount">1 / 1</span>
+    <button id="lbNext" type="button" aria-label="다음 캡처">다음 ›</button>
+  </div>
+</div>
+
 <script>
-/* ─────────────────────────────────────────────────────────────
-   새 글을 추가할 때는 아래 배열에 한 줄만 더 넣으면 됩니다.
-   1) 캡처 이미지를 assets/naver-rank/ 에 넣기
-   2) RANK1(1위) 또는 RANK23(2~3위) 에 항목 추가
-   3) 페이지 상단 .stats 의 숫자만 고치기
-   rank: 숫자, keyword: 검색어, shop: 가게, title: 글 제목,
-   url: 글 주소, img: 캡처 경로, checked: 확인 날짜, note: 한 줄 설명(선택)
-   ───────────────────────────────────────────────────────────── */
-const RANK1 = [
+/* ───────────────────────────────────────────────────────────────
+   새 글을 추가할 때
+   1) 캡처를 assets/naver-rank/ 에 넣기 (NN-키워드-card.jpg / -full.jpg)
+   2) 아래 CASES 에 항목 추가 (rank, keyword, shop, title, url, img, checked, note)
+   3) 갤러리 필터 숫자(.chip em)와 .stats 숫자 고치기
+   ※ 순위는 확인한 그대로만 적습니다. 1위가 아니면 1위로 쓰지 않습니다.
+   ─────────────────────────────────────────────────────────────── */
+const CASES = [
   {
-    rank: 1,
+    rank: 1, cat: 'play',
+    keyword: '레이저아레나 포항점',
+    shop: '레이저아레나 포항점 · 포항 두호동',
+    title: '포항놀거리 레이저아레나 포항점 비오는 날 방문 솔직후기',
+    url: 'https://blog.naver.com/perfume7942/224513029725',
+    img: '07-laserarena-pohangjeom',
+    checked: '2026-12-13',
+    note: '상호 전체를 검색해도 블로그 탭 첫 번째 글입니다.'
+  },
+  {
+    rank: 1, cat: 'play',
+    keyword: '포항 레이저아레나',
+    shop: '레이저아레나 포항점 · 포항 두호동',
+    title: '포항놀거리 레이저아레나 포항점 비오는 날 방문 솔직후기',
+    url: 'https://blog.naver.com/perfume7942/224513029725',
+    img: '06-laserarena-pohang',
+    checked: '2026-12-12',
+    note: '체험단으로 다녀온 글입니다. 첫 화면에 1위로 잡혔습니다.'
+  },
+  {
+    rank: 1, cat: 'play',
     keyword: '스마일 파크골프',
     shop: 'GTR 스마일 파크골프 스크린 · 포항 양덕동',
     title: '포항 양덕동스크린골프 GTR 스마일 파크골프 스크린, 골프 초보도 푹 빠진 이색 데이트!',
     url: 'https://blog.naver.com/perfume7942/224501971264',
-    img: 'assets/naver-rank/01-smile-parkgolf-card.jpg?v=20261211',
+    img: '01-smile-parkgolf',
     checked: '2026-12-11',
     note: '가게 이름 그대로 검색했을 때 블로그 탭 첫 번째 글입니다.'
   },
   {
-    rank: 1,
+    rank: 1, cat: 'play',
     keyword: 'GTR 스마일 파크골프',
     shop: 'GTR 스마일 파크골프 스크린 · 포항 양덕동',
     title: '포항 양덕동스크린골프 GTR 스마일 파크골프 스크린, 골프 초보도 푹 빠진 이색 데이트!',
     url: 'https://blog.naver.com/perfume7942/224501971264',
-    img: 'assets/naver-rank/02-gtr-smile-parkgolf-card.jpg?v=20261211',
+    img: '02-gtr-smile-parkgolf',
     checked: '2026-12-11',
     note: '상호 전체를 검색해도 같은 글이 1위입니다.'
   },
   {
-    rank: 1,
+    rank: 1, cat: 'play',
     keyword: '양덕동 스크린골프',
     shop: 'GTR 스마일 파크골프 스크린 · 포항 양덕동',
     title: '포항 양덕동스크린골프 GTR 스마일 파크골프 스크린, 골프 초보도 푹 빠진 이색 데이트!',
     url: 'https://blog.naver.com/perfume7942/224501971264',
-    img: 'assets/naver-rank/03-yangdeok-screengolf-card.jpg?v=20261211',
+    img: '03-yangdeok-screengolf',
     checked: '2026-12-11',
     note: '손님이 실제로 치는 지역+업종 검색어에서도 1위입니다.'
-  }
-];
-
-const RANK23 = [
+  },
   {
-    rank: 2,
+    rank: 2, cat: 'play',
     keyword: '영일대 파티룸',
     shop: '포항 파티룸 렌탈스튜디오 발리 · 두호동',
     title: '포항파티룸 영일대파티룸 렌탈스튜디오 발리, 오빠랑 큰 TV로 영화 보고 온 후기',
     url: 'https://blog.naver.com/perfume7942/224503405579',
-    img: 'assets/naver-rank/04-yeongildae-party-2-card.jpg?v=20261211',
+    img: '04-yeongildae-party-2',
     checked: '2026-12-11',
     note: '같은 가게를 다룬 다른 글이 바로 위에 있는 상태입니다.'
   },
   {
-    rank: 3,
+    rank: 3, cat: 'beauty',
     keyword: '포항 창포동 속눈썹펌',
     shop: '그리다뷰티 포항본점 · 창포동',
     title: '포항 창포동 속눈썹펌 그리다뷰티 후기, 포항 북구 속눈썹펌 바짝 C컬 역대급이었어요',
     url: 'https://blog.naver.com/perfume7942/224509252809',
-    img: 'assets/naver-rank/05-changpo-lash-3-card.jpg?v=20261211',
+    img: '05-changpo-lash-3',
     checked: '2026-12-11',
     note: '이 검색어에서는 같은 매장을 다룬 최근 글 두 편이 위에 있었습니다.'
   }
@@ -372,37 +972,385 @@ const RANK_TABLE = [
   { keyword: '그리다뷰티', rank: 3, post: '그리다뷰티' }
 ];
 
-(function render(){
+/* 업종별로 보여 줄 실제 기록 (없는 업종은 솔직하게 '아직 없음'으로 표기) */
+const CATS = {
+  food: {
+    label: '음식·고기집',
+    items: [{
+      rank: 3,
+      keyword: '포항시내 칼국수',
+      shop: '국수이야기 · 포항',
+      url: 'https://blog.naver.com/perfume7942/224507930238',
+      checked: '2026-12-11',
+      note: '국수이야기 글은 2~3위 구간에서 꾸준히 확인되고 있습니다. 1위 캡처가 잡히면 이 자리에 바로 올립니다.'
+    }],
+    extra: '칼국수·떡갈비·추어탕까지 음식 글을 여러 편 썼고, 1위 기록은 아직 놀거리 쪽이 더 많습니다.'
+  },
+  cafe: {
+    label: '카페·디저트',
+    items: [],
+    empty: {
+      title: '아직 포항 카페 1위 캡처는 없습니다',
+      body: '카페 글은 아직 1위로 확인된 기록이 없어서, 있는 것처럼 보여 드리지 않겠습니다. 사장님 가게가 카페라면 첫 기록을 같이 만들어 볼 수 있어요.'
+    }
+  },
+  beauty: {
+    label: '뷰티·케어',
+    items: [{
+      rank: 3,
+      keyword: '포항 창포동 속눈썹펌',
+      shop: '그리다뷰티 포항본점 · 창포동',
+      img: '05-changpo-lash-3',
+      url: 'https://blog.naver.com/perfume7942/224509252809',
+      checked: '2026-12-11',
+      title: '포항 창포동 속눈썹펌 그리다뷰티 후기',
+      note: '12월 9일까지는 이 검색어에서 1위였고, 같은 매장을 다룬 새 글이 올라오며 3위가 됐습니다. 순위는 이렇게 움직입니다.'
+    }]
+  },
+  play: {
+    label: '체험·놀거리',
+    items: [
+      {
+        rank: 1,
+        keyword: '레이저아레나 포항점',
+        shop: '레이저아레나 포항점 · 포항 두호동',
+        img: '07-laserarena-pohangjeom',
+        url: 'https://blog.naver.com/perfume7942/224513029725',
+        checked: '2026-12-13',
+        title: '포항놀거리 레이저아레나 포항점 비오는 날 방문 솔직후기',
+        note: '체험단으로 다녀와 쓴 글이 상호 전체 검색어에서 1위입니다.'
+      },
+      {
+        rank: 1,
+        keyword: '스마일 파크골프',
+        shop: 'GTR 스마일 파크골프 스크린 · 포항 양덕동',
+        img: '01-smile-parkgolf',
+        url: 'https://blog.naver.com/perfume7942/224501971264',
+        checked: '2026-12-11',
+        title: '포항 양덕동스크린골프 GTR 스마일 파크골프 스크린',
+        note: '가게 이름·상호 전체·지역+업종, 세 검색어에서 모두 1위입니다.'
+      }
+    ]
+  }
+};
+
+(function(){
+  'use strict';
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const imgCard = name => 'assets/naver-rank/' + name + '-card.jpg?v=20261213';
+  const imgFull = name => 'assets/naver-rank/' + name + '-full.jpg?v=20261213';
 
-  const card = it => `
-    <article class="cap">
-      <div class="cap-top">
-        <span class="rank r${it.rank}">${it.rank}위</span>
-        <span class="tab">모바일 네이버 · 블로그 탭 · 관련도순</span>
-      </div>
-      <h3 class="kw">${esc(it.keyword)}<small>${esc(it.shop)}</small></h3>
-      <a class="shot" href="${esc(it.img.replace('-card.jpg','-full.jpg'))}" target="_blank" rel="noopener" title="검색창까지 나온 원본 화면 보기">
-        <img src="${esc(it.img)}" alt="${esc(it.keyword)} 검색 결과 ${it.rank}위 화면 (${it.checked} 확인)" loading="lazy">
-      </a>
-      <div class="shot-note">캡처를 누르면 검색창까지 나온 원본 화면이 열립니다</div>
-      <div class="cap-body">
-        ${it.note ? `<p>${esc(it.note)}</p>` : ''}
-        <div class="cap-links">
-          <a class="btn pri" href="${esc(it.url)}" target="_blank" rel="noopener">글 보러가기 ↗</a>
+  /* ── 진행 상태 ─────────────────────── */
+  const done = {1:false, 2:false, 3:false};
+  const dots = {1:$('#dotA'), 2:$('#dotB'), 3:$('#dotC')};
+  const states = {1:$('#state1'), 2:$('#state2'), 3:$('#state3')};
+
+  let toastTimer = null;
+  function toast(msg){
+    const t = $('#toast');
+    $('#toastText').textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 3200);
+  }
+
+  function markStep(n, message){
+    if (done[n]) return;
+    done[n] = true;
+    if (states[n]){ states[n].textContent = '완료'; states[n].classList.add('done'); }
+    if (dots[n]) dots[n].classList.add('on');
+    const left = Object.keys(done).filter(k => !done[k]).length;
+    $('#missionCount').textContent = String(3 - left);
+    const nx = $('#next' + n);
+    if (nx) nx.classList.add('show');
+    toast(message + ' · 남은 단계 ' + left + '개');
+    if (left === 0){ $('#finish').classList.add('show'); }
+  }
+
+  /* ── STEP 1 : 카드 뒤집기 ───────────── */
+  const flipped = new Set();
+  ['A','B'].forEach(k => {
+    const card = $('#flip' + k);
+    card.addEventListener('click', () => {
+      card.classList.toggle('is-flipped');
+      const on = card.classList.contains('is-flipped');
+      card.setAttribute('aria-pressed', on ? 'true' : 'false');
+      $('.face.back', card).setAttribute('aria-hidden', on ? 'false' : 'true');
+      $('.face.front', card).setAttribute('aria-hidden', on ? 'true' : 'false');
+      if (on) flipped.add(k); else flipped.delete(k);
+      if (flipped.size === 2) markStep(1, '1단계 완료! 카드 두 장을 다 보셨어요');
+    });
+  });
+
+  /* ── STEP 2 : 알림 & 업종 ──────────── */
+  const notifBtn = $('#notifBtn');
+  const catPanel = $('#catPanel');
+  notifBtn.addEventListener('click', () => {
+    const open = notifBtn.getAttribute('aria-expanded') !== 'true';
+    notifBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    $('#notifGo').textContent = open ? '접기' : '열기';
+    if (open){
+      catPanel.hidden = false;
+      requestAnimationFrame(() => catPanel.classList.add('open'));
+      catPanel.scrollIntoView({behavior:'smooth', block:'center'});
+    } else {
+      catPanel.classList.remove('open');
+      setTimeout(() => { if (notifBtn.getAttribute('aria-expanded') !== 'true') catPanel.hidden = true; }, 300);
+    }
+  });
+
+  const caseOut = $('#caseOut');
+  function rankLabel(r){
+    if (r === 1) return '블로그 탭 1위';
+    return '블로그 탭 ' + r + '위';
+  }
+  function renderCase(key){
+    const c = CATS[key];
+    if (!c) return;
+    let html = '';
+    if (c.items && c.items.length){
+      html = c.items.map((it, i) => {
+        const top = `
+          <div class="case-top">
+            <span class="rank r${it.rank}">${rankLabel(it.rank)}</span>
+            <span class="tab">모바일 네이버 · 블로그 탭 · 관련도순</span>
+          </div>
+          <h4 class="case-kw">${esc(it.keyword)}<small>${esc(it.shop)}</small></h4>`;
+        const img = it.img ? `
+          <button class="case-img" type="button" data-open-full="${esc(it.img)}" data-cap="${esc(it.keyword)} · ${rankLabel(it.rank)} · ${esc(it.checked)} 확인" aria-label="캡처 크게 보기">
+            <img src="${imgCard(it.img)}" alt="${esc(it.keyword)} 검색 결과 ${it.rank}위 화면" loading="${i === 0 ? 'eager' : 'lazy'}">
+          </button>` : '';
+        const body = `
+          <div class="case-body">
+            <p>${esc(it.note || '')}</p>
+            <div class="case-links">
+              <a class="btn sm" href="${esc(it.url)}" target="_blank" rel="noopener">글 보러가기 ↗</a>
+              ${it.img ? `<button class="btn sm ghost" type="button" data-open-full="${esc(it.img)}" data-cap="${esc(it.keyword)} · ${rankLabel(it.rank)}">캡처 크게 보기</button>` : ''}
+            </div>
+            <div class="meta"><span>확인 ${esc(it.checked)}</span>${it.title ? `<span>글 제목: ${esc(it.title)}</span>` : ''}</div>
+          </div>`;
+        return `<article class="case-card">${top}${img}${body}</article>`;
+      }).join('<div style="height:12px"></div>');
+      if (c.extra) html += `<p class="mock-cap" style="margin-top:10px"><span aria-hidden="true">ℹ️</span><span>${esc(c.extra)}</span></p>`;
+    } else if (c.empty){
+      html = `
+        <div class="case-empty">
+          <span class="lock">🔒 아직 기록 없음</span>
+          <h4>${esc(c.empty.title)}</h4>
+          <p>${esc(c.empty.body)}</p>
+          <div class="case-links"><a class="btn sm" href="#contact">가게 이름 보내기</a></div>
+        </div>`;
+    }
+    caseOut.innerHTML = html;
+    caseOut.scrollIntoView({behavior:'smooth', block:'nearest'});
+  }
+
+  $$('.cat').forEach(btn => {
+    btn.addEventListener('click', () => {
+      $$('.cat').forEach(b => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+      renderCase(btn.dataset.cat);
+      markStep(2, '2단계 완료! ' + CATS[btn.dataset.cat].label + ' 기록을 열었어요');
+    });
+  });
+
+  /* ── STEP 3 : 노출 테스트 ──────────── */
+  const simForm = $('#simForm');
+  const shopInput = $('#shopInput');
+  const sim = $('#sim');
+  const simBar = $('#simBar');
+  const simPct = $('#simPct');
+  const simStatus = $('#simStatus');
+  const simBarWrap = $('#simBarWrap');
+  const steps = $$('#simSteps li');
+  const stepLabels = ['키워드 선정 중…', '원고와 사진 정리 중…', '네이버 블로그 발행 중…', '블로그 탭 1위 확인 중…'];
+  let simTimer = null, simulated = false;
+
+  function resetSim(){
+    clearInterval(simTimer); simTimer = null;
+    simBar.style.width = '0%';
+    simPct.textContent = '0%';
+    simBarWrap.setAttribute('aria-valuenow', '0');
+    simStatus.textContent = '준비 중';
+    steps.forEach(li => li.classList.remove('on','done'));
+  }
+
+  function paint(p){
+    simBar.style.width = p + '%';
+    simPct.textContent = Math.round(p) + '%';
+    simBarWrap.setAttribute('aria-valuenow', String(Math.round(p)));
+    let stage = 0;
+    steps.forEach((li, i) => {
+      const at = Number(li.dataset.at);
+      if (p >= at + 12){ li.classList.add('done'); li.classList.remove('on'); }
+      else if (p >= at){ li.classList.add('on'); li.classList.remove('done'); stage = i; }
+      else { li.classList.remove('on','done'); }
+    });
+    simStatus.textContent = p >= 100 ? '블로그 탭 1위 달성! (체험용 예시)' : stepLabels[stage];
+  }
+
+  function finishSim(){
+    clearInterval(simTimer); simTimer = null;
+    paint(100);
+    steps.forEach(li => { li.classList.add('done'); li.classList.remove('on'); });
+    $('#simResult').hidden = false;
+    simulated = true;
+    $('#runBtn').textContent = '다시 테스트하기';
+    $('#runBtn').disabled = false;
+    markStep(3, '3단계 완료! 노출 테스트를 끝까지 봤어요');
+  }
+
+  let simValue = 0;
+  function runSim(){
+    resetSim();
+    $('#simResult').hidden = true;
+    sim.hidden = false;
+    const k = shopInput.value.trim();
+    const kw = k ? k : '사장님 가게';
+    $('#mockKw').textContent = kw;
+    $('#mockTitle').textContent = '포항 ' + kw + ', 직접 다녀온 솔직후기';
+    simValue = 0;
+    paint(0);
+    $('#runBtn').disabled = true;
+    $('#runBtn').textContent = '진행 중…';
+    sim.scrollIntoView({behavior:'smooth', block:'center'});
+
+    simTimer = setInterval(() => {
+      simValue += Math.max(1.1, (100 - simValue) * 0.035);
+      if (simValue >= 100){ simValue = 100; paint(100); finishSim(); return; }
+      paint(simValue);
+    }, 55);
+  }
+
+  simForm.addEventListener('submit', e => {
+    e.preventDefault();
+    if (simTimer) return;      // 진행 중이면 중복 실행 방지
+    runSim();
+  });
+
+  $('#skipBtn').addEventListener('click', () => { if (simTimer) finishSim(); });
+
+  /* ── 갤러리 ────────────────────────── */
+  const grid = $('#galleryGrid');
+  let filter = 'all';
+
+  function visibleCases(){
+    if (filter === 'all') return CASES;
+    if (filter === '1') return CASES.filter(c => c.rank === 1);
+    return CASES.filter(c => c.rank !== 1);
+  }
+
+  function renderGallery(){
+    const list = visibleCases();
+    grid.innerHTML = list.map((c, i) => `
+      <article class="gcard">
+        <div class="g-top">
+          <span class="rank r${c.rank}">${rankLabel(c.rank)}</span>
+          <span class="tab">검색창 + 블로그 탭</span>
         </div>
-        <div class="meta"><span>글 제목: ${esc(it.title)}</span><span>확인 ${esc(it.checked)}</span></div>
-      </div>
-    </article>`;
+        <h3>${esc(c.keyword)}<small>${esc(c.shop)}</small></h3>
+        <button class="g-btn" type="button" data-open-full="${esc(c.img)}" data-cap="${esc(c.keyword)} · ${rankLabel(c.rank)} · ${esc(c.checked)} 확인"
+          aria-label="${esc(c.keyword)} ${c.rank}위 캡처 크게 보기">
+          <img src="${imgCard(c.img)}" alt="${esc(c.keyword)} 검색 결과 ${c.rank}위 화면" loading="${i < 2 ? 'eager' : 'lazy'}">
+        </button>
+        <div class="g-foot">
+          <span>확인 ${esc(c.checked)}</span>
+          <a href="${esc(c.url)}" target="_blank" rel="noopener">글 보러가기 ↗</a>
+        </div>
+      </article>`).join('');
+  }
 
-  document.getElementById('rank1').innerHTML = RANK1.map(card).join('');
-  document.getElementById('rank23').innerHTML = RANK23.map(card).join('');
-  document.getElementById('rankTable').innerHTML = RANK_TABLE.map(r => `
+  $$('.chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      filter = chip.dataset.filter;
+      $$('.chip').forEach(c => c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'));
+      renderGallery();
+    });
+  });
+
+  $('#rankTable').innerHTML = RANK_TABLE.map(r => `
     <tr>
       <td>${esc(r.keyword)}</td>
       <td><span class="rk r${r.rank}">${r.rank}위</span></td>
       <td>${esc(r.post)}</td>
     </tr>`).join('');
+
+  /* ── 라이트박스 ─────────────────────── */
+  const lb = $('#lb');
+  const lbImg = $('#lbImg');
+  const lbCap = $('#lbCap');
+  const lbCount = $('#lbCount');
+  let lbList = [], lbIdx = 0, lastFocus = null;
+
+  function openLb(name, cap){
+    if (filter === 'all') lbList = CASES.slice();
+    else if (filter === '1') lbList = CASES.filter(c => c.rank === 1);
+    else lbList = CASES.filter(c => c.rank !== 1);
+    const idx = lbList.findIndex(c => c.img === name);
+    if (idx < 0){
+      lbList = CASES.filter(c => c.img === name);
+      lbIdx = 0;
+    } else {
+      lbIdx = idx;
+    }
+    lastFocus = document.activeElement;
+    lb.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    showLb(lbIdx, cap);
+    $('#lbClose').focus();
+  }
+
+  function showLb(i, cap){
+    const c = lbList[i];
+    if (!c) return;
+    lbImg.src = imgFull(c.img);
+    lbImg.alt = c.keyword + ' 검색 결과 ' + c.rank + '위 화면';
+    lbCap.textContent = cap || (c.keyword + ' · ' + rankLabel(c.rank) + ' · ' + c.checked + ' 확인');
+    lbCount.textContent = (i + 1) + ' / ' + lbList.length;
+    $('#lbPrev').disabled = lbList.length < 2;
+    $('#lbNext').disabled = lbList.length < 2;
+  }
+
+  function closeLb(){
+    lb.classList.remove('show');
+    document.body.style.overflow = '';
+    lbImg.src = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  function stepLb(d){
+    if (lbList.length < 2) return;
+    lbIdx = (lbIdx + d + lbList.length) % lbList.length;
+    showLb(lbIdx);
+  }
+
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('[data-open-full]');
+    if (btn){
+      openLb(btn.dataset.openFull, btn.dataset.cap);
+    }
+  });
+  $('#lbClose').addEventListener('click', closeLb);
+  $('#lbPrev').addEventListener('click', () => stepLb(-1));
+  $('#lbNext').addEventListener('click', () => stepLb(1));
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('show')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') stepLb(-1);
+    if (e.key === 'ArrowRight') stepLb(1);
+  });
+
+  /* ── 스크롤 등장 ───────────────────── */
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.06});
+    $$('.reveal').forEach(el => io.observe(el));
+  }
+
+  renderGallery();
 })();
 </script>
 </body>
