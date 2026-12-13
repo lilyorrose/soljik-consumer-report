@@ -107,20 +107,24 @@
   .stat.naver b{color:var(--naver-d)}
 
   /* 히어로 비주얼 */
-  .stage{position:relative;padding:16px 8px;display:none}
-  .stage::before{content:"";position:absolute;inset:8% 4% 4%;border-radius:36px;
+  .stage{position:relative;padding:16px 6px 4px;display:none}
+  .stage::before{content:"";position:absolute;inset:8% 2% 4%;border-radius:36px;
     background:radial-gradient(60% 60% at 50% 45%, rgba(37,88,232,.16), rgba(3,199,90,.08) 62%, transparent 72%);filter:blur(6px)}
   .shot{position:relative;border-radius:18px;overflow:hidden;background:#fff;border:1px solid #fff;
     box-shadow:0 2px 4px rgba(12,26,51,.06), 0 30px 50px -26px rgba(12,26,51,.55)}
   .shot img{width:100%;height:auto}
-  .shot.s1{transform:rotate(-3deg);z-index:2}
-  .shot.s2{position:absolute;right:2%;bottom:-6%;width:62%;transform:rotate(3.5deg);z-index:3}
-  .float-badge{position:absolute;left:-6px;top:2px;z-index:4;display:inline-flex;align-items:center;gap:6px;
+  .shot.s1{transform:rotate(-1.4deg);z-index:2}
+  .float-badge{position:absolute;left:2px;top:-2px;z-index:4;display:inline-flex;align-items:center;gap:6px;
     background:linear-gradient(180deg,#0ad168,#02a94b);color:#fff;font-size:13px;font-weight:800;padding:8px 13px;border-radius:999px;
     box-shadow:inset 0 1px 0 rgba(255,255,255,.4), 0 14px 26px -12px rgba(3,199,90,.95);transform:rotate(-3deg);
     animation:floaty 5s ease-in-out infinite}
-  .stage-cap{position:absolute;left:8px;bottom:-14px;z-index:5;font-size:11.5px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.9);
-    border:1px solid var(--line);padding:5px 10px;border-radius:999px}
+  .proof{position:relative;z-index:3;display:flex;align-items:center;gap:10px;width:fit-content;max-width:94%;
+    margin:-18px 0 0 16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px 10px 11px;
+    box-shadow:inset 0 1px 0 #fff, 0 18px 30px -20px rgba(12,26,51,.65);transform:rotate(-1deg)}
+  .proof .p-ic{flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+    background:var(--naver-soft);border:1px solid #c7efd7;color:#0a8a45;font-size:13px;font-weight:800}
+  .proof b{display:block;font-size:13.5px;font-weight:800;line-height:1.3;letter-spacing:-.02em}
+  .proof small{display:block;margin-top:2px;font-size:11px;color:var(--muted);font-weight:700}
   @keyframes floaty{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-7px)}}
 
   /* ── 1만 원 제안 ─────────────────────── */
@@ -257,8 +261,8 @@
   .tab{font-size:11.5px;font-weight:800;color:var(--muted);background:#f5f7fc;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
   .case-kw{margin:9px 15px 0;font-size:19px;font-weight:800;letter-spacing:-.025em;line-height:1.35}
   .case-kw small{display:block;margin-top:3px;font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:0}
-  .case-img{display:block;width:100%;border:0;padding:0;background:#eef2f8;cursor:zoom-in;margin-top:12px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
-  .case-img img{width:100%;height:auto;display:block}
+  .case-img{display:flex;justify-content:center;width:100%;border:0;padding:0;background:#f1f5fb;cursor:zoom-in;margin-top:12px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+  .case-img img{width:100%;max-width:640px;height:auto;display:block;background:#fff}
   .case-body{padding:12px 15px 15px}
   .case-body p{margin:0;font-size:14px;color:var(--ink2);line-height:1.6}
   .case-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
@@ -328,13 +332,12 @@
   .mock-blog{font-size:11.5px;font-weight:800;color:var(--muted)}
   .mock-title{margin:3px 0 0;font-size:14.5px;font-weight:800;color:#1a5fd0;line-height:1.4;letter-spacing:-.02em}
   .mock-snip{margin:4px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  .mock-thumb{width:74px;height:74px;border-radius:12px;flex:0 0 74px;background:linear-gradient(150deg,#e7eefb,#d9e6f9);display:grid;place-items:center;font-size:22px}
-  .mock-badge{position:absolute;right:10px;top:52px;transform:rotate(-6deg);background:linear-gradient(180deg,#0ad168,#02a94b);color:#fff;
+  .mock-thumb{position:relative;width:74px;height:74px;border-radius:12px;flex:0 0 74px;background:linear-gradient(150deg,#e7eefb,#d9e6f9);display:grid;place-items:center;font-size:22px}
+  .mock-badge{position:absolute;right:-7px;top:-9px;transform:rotate(-6deg);background:linear-gradient(180deg,#0ad168,#02a94b);color:#fff;
     font-size:12.5px;font-weight:800;padding:6px 11px;border-radius:999px;box-shadow:0 10px 18px -10px rgba(3,199,90,.95);
     animation:stamp .5s .1s cubic-bezier(.2,1.5,.4,1) both}
   @keyframes stamp{from{transform:rotate(-16deg) scale(.4);opacity:0}to{transform:rotate(-6deg) scale(1);opacity:1}}
-  .mock-flag{position:absolute;left:10px;top:54px;background:rgba(12,26,51,.78);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.02em;
-    padding:4px 8px;border-radius:6px}
+  .mock-example{flex:0 0 auto;background:#eef2f8;color:#5b6a80;font-size:10.5px;font-weight:800;letter-spacing:.01em;border-radius:7px;padding:5px 7px;white-space:nowrap}
   .mock-cap{margin:8px 2px 0;font-size:11.5px;color:var(--muted);display:flex;gap:6px;align-items:flex-start}
 
   .contract{margin-top:12px;display:grid;gap:9px;grid-template-columns:1fr 1fr}
@@ -473,10 +476,8 @@
     h2{letter-spacing:-0.035em}
   }
   @media (max-width:900px){
-    .stage{display:block;max-width:420px;margin:2px auto 0;padding:10px 4px 18px}
-    .shot.s2{display:none}
-    .shot.s1{transform:rotate(-1.5deg)}
-    .stage-cap{bottom:2px}
+    .stage{display:block;max-width:430px;margin:2px auto 0;padding:14px 4px 6px}
+    .proof{margin-left:10px}
   }
   @media (max-width:560px){
     .offer-seal{display:none}
@@ -547,13 +548,16 @@
 
       <div class="stage" aria-hidden="true">
         <span class="float-badge">✓ 블로그 탭 1위</span>
-        <div class="shot s2">
-          <img src="assets/naver-rank/01-smile-parkgolf-card.jpg?v=20261213" alt="">
-        </div>
         <div class="shot s1">
-          <img src="assets/naver-rank/07-laserarena-pohangjeom-card.jpg?v=20261213" alt="">
+          <img src="assets/naver-rank/07-laserarena-pohangjeom-card.jpg?v=20261213" alt="" loading="eager">
         </div>
-        <span class="stage-cap">모바일 네이버 · 검색창 + 블로그 탭 캡처</span>
+        <div class="proof">
+          <span class="p-ic" aria-hidden="true">✓</span>
+          <span>
+            <b>레이저아레나 포항점 · 블로그 탭 1위</b>
+            <small>2026.12.13 직접 검색해 캡처</small>
+          </span>
+        </div>
       </div>
     </div>
 
@@ -679,7 +683,7 @@
           <button class="cat" type="button" data-cat="play" aria-pressed="false">
             <span class="cat-ic" aria-hidden="true">🎯</span>
             <b>체험·놀거리</b>
-            <small>1위 5건</small>
+            <small>1위 5개 키워드</small>
           </button>
         </div>
         <div class="case-out" id="caseOut" aria-live="polite"></div>
@@ -739,11 +743,9 @@
           <div class="mock-top">
             <span class="mock-logo" aria-hidden="true">N</span>
             <span class="mock-input" id="mockKw">사장님 가게</span>
-            <span style="font-size:16px" aria-hidden="true">🔍</span>
+            <span class="mock-example">예시 화면</span>
           </div>
           <div class="mock-tabs"><b>블로그</b><span>카페</span><span>클립</span><span>이미지</span><span>지도</span></div>
-          <span class="mock-flag">예시 화면</span>
-          <span class="mock-badge">1위</span>
           <div class="mock-row">
             <span class="mock-av" aria-hidden="true">솔</span>
             <div class="mock-body">
@@ -751,7 +753,7 @@
               <p class="mock-title" id="mockTitle">포항 사장님 가게, 직접 다녀온 솔직후기</p>
               <p class="mock-snip">가게 외관부터 메뉴판, 음식, 자리까지 그대로 담았습니다. 위치·영업시간·주차까지 한 번에 보이게 적었어요.</p>
             </div>
-            <span class="mock-thumb" aria-hidden="true">📷</span>
+            <span class="mock-thumb" aria-hidden="true">📷<span class="mock-badge">1위</span></span>
           </div>
         </div>
         <p class="mock-cap"><span aria-hidden="true">ℹ️</span><span>지금 보신 화면은 <b>체험용 예시</b>입니다. 실제 순위는 그날 검색해서 캡처로 보여 드립니다.</span></p>
