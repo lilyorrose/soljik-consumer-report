@@ -266,7 +266,7 @@
   .rank{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;color:#fff;background:linear-gradient(180deg,#0ad168,#02a94b);
     border-radius:999px;padding:4px 11px;box-shadow:0 6px 12px -8px rgba(3,199,90,.9)}
   .rank.r2{background:linear-gradient(180deg,#3a6cf7,#1f45cd);box-shadow:0 6px 12px -8px rgba(37,88,232,.9)}
-  .rank.r3{background:linear-gradient(180deg,#6f7d97,#56637c);box-shadow:none}
+  .rank.r3,.rank.r4,.rank.r5{background:linear-gradient(180deg,#6f7d97,#56637c);box-shadow:none}
   .rank.r0{background:linear-gradient(180deg,#9aa6ba,#7d889c);box-shadow:none}
   .tab{font-size:11.5px;font-weight:800;color:var(--muted);background:#f5f7fc;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
   .case-kw{margin:9px 15px 0;font-size:19px;font-weight:800;letter-spacing:-.025em;line-height:1.35}
@@ -412,7 +412,7 @@
   .tbl tr:last-child td{border-bottom:0}
   .rk{display:inline-block;min-width:28px;text-align:center;font-weight:800;font-size:11.5px;border-radius:8px;padding:2px 6px;background:var(--naver-soft);color:#0a7a3b}
   .rk.r2{background:var(--blue-soft);color:var(--blue)}
-  .rk.r3{background:#f1f3f8;color:var(--ink2)}
+  .rk.r3,.rk.r4,.rk.r5{background:#f1f3f8;color:var(--ink2)}
 
   .how{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
   .how div{background:linear-gradient(160deg,#fff,#f7faff);border:1px solid var(--line);border-radius:14px;padding:12px 13px;font-size:13px;font-weight:700;color:var(--ink2)}
@@ -1475,8 +1475,7 @@ const CATS = {
 
   function openLb(name, cap){
     if (filter === 'all') lbList = CASES.slice();
-    else if (filter === '1') lbList = CASES.filter(c => c.rank === 1);
-    else lbList = CASES.filter(c => c.rank !== 1);
+    else lbList = visibleCases();
     const idx = lbList.findIndex(c => c.img === name);
     if (idx < 0){
       lbList = CASES.filter(c => c.img === name);
