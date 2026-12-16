@@ -86,6 +86,10 @@
     background:linear-gradient(transparent 66%,rgba(37,88,232,.14) 66%);border-radius:3px}
   .lead{margin:14px 0 0;font-size:16.5px;color:var(--ink2);line-height:1.7}
   .lead b{color:var(--ink);font-weight:800}
+  .hero-hook{margin:14px 0 0;padding:12px 15px;border-radius:4px 14px 14px 4px;
+    background:linear-gradient(180deg,#f2fbf6,#eafaf1);border:1px solid #cdeeda;border-left:3px solid var(--naver);
+    font-size:15.5px;font-weight:800;line-height:1.58;color:var(--ink);letter-spacing:-.02em}
+  .hero-hook b{color:#08743a;background:linear-gradient(transparent 64%,#cdf3dd 64%)}
   .hero-btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-size:15.5px;font-weight:800;letter-spacing:-.01em;
     padding:0 20px;min-height:54px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer;
@@ -140,6 +144,13 @@
   .offer-line b{font-weight:inherit;color:var(--blue-d);background:linear-gradient(transparent 62%,#dbe6ff 62%)}
   .offer-sub{margin:8px 0 0;font-size:13.5px;font-weight:700;color:var(--muted)}
   .offer-sub b{color:var(--ink2)}
+  .offer-why{display:grid;gap:9px;margin:14px 0 0;padding:13px 14px;border-radius:14px;
+    background:rgba(255,255,255,.8);border:1px solid #e0eafa;box-shadow:inset 0 1px 0 #fff}
+  .offer-why p{display:grid;grid-template-columns:20px 1fr;gap:9px;margin:0;
+    font-size:13.5px;font-weight:700;line-height:1.56;color:var(--ink2);letter-spacing:-.012em}
+  .offer-why .ic{width:20px;height:20px;flex:0 0 20px;border-radius:50%;display:grid;place-items:center;margin-top:1px;
+    font-size:11px;font-weight:800;background:var(--naver-soft);border:1px solid #c7efd7;color:#0a8a45}
+  .offer-why .ic.warn{background:#fff2f2;border-color:#f7d7d7;color:#c0392b}
   .offer-seal{flex:0 0 auto;width:88px;height:88px;border-radius:50%;display:grid;place-items:center;align-content:center;
     transform:rotate(-7deg);border:1px solid #ead59a;color:#7a5410;text-align:center;line-height:1.05;
     background:radial-gradient(circle at 34% 26%,#fffdf6 0%,#fbeecb 58%,#f1dca0 100%);
@@ -578,6 +589,7 @@
           아래에서 <b>세 가지만 눌러 보시면</b>, 제가 어떤 순서로 글을 쓰고 어떻게 1위를 확인하는지
           30초 안에 보실 수 있어요.
         </p>
+        <p class="hero-hook">손님은 가게 앞에 서서도 먼저 <b>검색해 보고</b> 들어갑니다.</p>
         <div class="hero-btns">
           <a class="btn pri" href="#mission1">1위 체험 시작하기 <span aria-hidden="true">↓</span></a>
           <a class="btn ghost" href="#gallery">실제 캡처 먼저 보기</a>
@@ -613,6 +625,10 @@
         <p class="offer-eyebrow">나 이렇게 노출시키고 있어요.</p>
         <p class="offer-line">방문 후기도 검색에 노출되면, <b>딱 1만 원</b>만 주세요.</p>
         <p class="offer-sub">글이 실제로 검색에 나온 걸 <b>확인하신 뒤에</b> 말씀 주시면 됩니다. 노출이 안 되면 0원입니다.</p>
+        <div class="offer-why">
+          <p><span class="ic warn" aria-hidden="true">!</span><span>사장님이 주방·매장에 계신 사이, 검색 화면을 채우지 않으면 손님은 옆 가게로 지나갑니다.</span></p>
+          <p><span class="ic" aria-hidden="true">✓</span><span>바쁜 사장님 대신, 신경 쓰지 않아도 검색 화면이 돌아가게 챙겨 드립니다.</span></p>
+        </div>
       </div>
       <span class="offer-seal" aria-hidden="true"><b>1만</b><span>원</span></span>
     </div>
